@@ -1,0 +1,45 @@
+{
+    "name": "1c-slides-data-interface",
+    "description": "Data interface for 1C:SDO slides courses",
+    "version": "0.0.4",
+    "author": {
+        "name": "Alexey Baranoshnikov",
+        "email": "itPiligrim@gmail.com"
+    },
+    "license": "CC BY-SA 4.0",
+    "homepage": "http://sdo.1c.ru",
+    "_id": "1c-slides-data-interface@0.0.4",
+    "_npmVersion": "6.1.0",
+    "_nodeVersion": "8.10.0",
+    "_npmUser": {
+        "name": "itpiligrim",
+        "email": "itpiligrim@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-Ozn3TJplDWrJLcxHlqZbTXrTXUILqHQ3s1zQ1j1JxVrl2ozCPFevoDDq42HkVWSq46PMOxuXSWN+aZ/rFjKElQ==",
+        "shasum": "35e4f1812ef65068836e03e1fca13286f6d5d778",
+        "tarball": "https://registry.npmjs.org/1c-slides-data-interface/-/1c-slides-data-interface-0.0.4.tgz",
+        "fileCount": 14,
+        "unpackedSize": 10518,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbGB28CRA9TVsSAnZWagAAVTkP/iF5C/QDd8EuuH8d55Jc\nkhkHd5ME3viSgfxeLaQ6XX0ogG5xR95kZkPxq7pCpLGVsoNwzrmz5Uc3WtMm\nxns5OLJ1ShHd5Koe31EpkdYCnlNbCyzlyzYwgE/KjxfGBkS7UMsKEivIQbm/\nJv8FeezcHlCtbDc3nM8sUpzh0NBNhaefsZF57ltuagfvCTuoeDIUFXjhGLf9\noYxeeM9GJKAkLOd8oMRPUwYDHfyqU4TqS1syHS+laXrInwOFpEdomF/kRhQs\nOQYz0ayo5jszHNl/z5gPh/7/Hpd2M8I1MntCpLq2ItxmKulWS1XGEahdTKnL\n864Bec/6tmQV4cvUUpM6oFTePzL6/7+q/jOj7eKjC+uihSwoYt0vlRE5ePEe\nGszQbOApUn31L72KsuIEOeADT859unaAO/QuhvLghbkXn3fEfWINYGaH33RH\nvs/t3Zfdjwga76eyWrqJSDFtLthUT8LYrP50JE86rq61ZZwPZB/g+9itj4RO\n3al0dhOlOVbqvQjlb2oXzxNBE+kkvWkQzGE8UvMijJXeUo5ohJGVCqyEf223\nhbkL+Kdu9mmA8vyCNY22MosdLw0Q1xoFw2CCnBQE6kS9fCaLnUo2xSzKQMqY\nCItsGnSFfbfsP3taB0sjZqgAQe0EtyZXTQr2yWYwolUiZJfp5uOMdEZUvuOk\nzFHt\r\n=B10R\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCkI3StR88FoguCcQOWdP6Y3PTz14kqpaS8t7xSA/eetQIhALErdXjPbFekR2T4Hw/UQWka84022xEtCOzBY3cO3xa4"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "itpiligrim",
+            "email": "itpiligrim@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1c-slides-data-interface_0.0.4_1528307131013_0.4427930392037158"
+    },
+    "_hasShrinkwrap": false,
+    "deprecated": "Package no longer supported. Contact Support at https://www.npmjs.com/support for more info."
+}

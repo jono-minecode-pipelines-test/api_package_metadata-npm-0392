@@ -1,0 +1,46 @@
+{
+    "name": "1khbet-bukmekerskaia-kontora-zerkalo-1xbet-wpwm-xyz-dbs5vjbqo",
+    "version": "1.0.0",
+    "description": "1khbet-bukmekerskaia-kontora-zerkalo-1xbet-wpwm-xyz-dbs5vjbqo",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1khbet-bukmekerskaia-kontora-zerkalo-1xbet-wpwm-xyz-dbs5vjbqo@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-RHD8dQD6Pt7GY8H/ahaa1ZZxnFoxpo9nkdlAGvBu5LIrPbRr5tzZ/bDP9ICQtB0krvMuuljVJhqPKNDGAJbPBw==",
+        "shasum": "326f3975b2a65d2d9019dc1825eef2271c6a2734",
+        "tarball": "https://registry.npmjs.org/1khbet-bukmekerskaia-kontora-zerkalo-1xbet-wpwm-xyz-dbs5vjbqo/-/1khbet-bukmekerskaia-kontora-zerkalo-1xbet-wpwm-xyz-dbs5vjbqo-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 7496,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC5wWef9KUAa+AL7Pyc4253wcs8Lpa7RVgLSUPtTAhsAwIhAOtlW9tpQCGwWqODusJ2GWkoXdC+TXfFrooSW7JrINT9"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxISACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmq6AA/9Hrsn0NFGS1cqKxANSwofib+GTgHc4Z9fFNas14aW4keo3saJ\r\nfsf5HDCthZZ93SgV/HWTOLx3wrJpkMTugtsOKDwoipO+jnjNnOSQRMpYt4T8\r\neAlloVULWrXZixvR4pXUViVj+fp4fHRVO5zdLXj2MRxElA9bl++suRnD9J0g\r\nzYV7vQafSHpAR192jhB+d0ITK/fKRI9sEKtmQ1kpkmMYtrzF+tIhdxS2ibcc\r\nSQPGRsk3cdSujYDGrhAC8ZQLPEH0lV2aGhL7RHOHIA9y4Ha5loaf2pnb9IIO\r\nbl9ZMuvKaBiP4kE/nBvYaYk6Wpi0n669N/Jp09kOzLvbCmAXceb4qI6df9k0\r\n9tNq+ZwD5V0q5ChNdm/+FAic28iPehSezgk6ZPaVSlU6/PsPCVmHP8YfER6v\r\nu5fPmmdZ6H1pUbb+CmUx5zTR+CyGLSww4K/et9cmyoHkRiVS+N3PJxuiItRd\r\nHvKwulI46OJWJ5o9FUBVUTPxmLKovu/sxVO+BqGCFQ/RZCasICBttKZnmc5u\r\n4rCqngPmqE9H1tngJCPABC9gJU4JnCvjNYPv1NzqEEP0S7NU1LKwnOuXs0Y/\r\noDQKMr8ihrpvINzVxo6MudFn2RYfa5ej8Dh/Bd9TIHg4ERSFJSRtez5hbVBq\r\nW6W7/gGFNg+NuOwUKYqLN13gejxxibtDdIY=\r\n=RGZF\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "jxfmhgqybzyd",
+        "email": "jxfmhgqybzyd@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jxfmhgqybzyd",
+            "email": "jxfmhgqybzyd@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1khbet-bukmekerskaia-kontora-zerkalo-1xbet-wpwm-xyz-dbs5vjbqo_1.0.0_1682117138284_0.7674675287037362"
+    },
+    "_hasShrinkwrap": false
+}

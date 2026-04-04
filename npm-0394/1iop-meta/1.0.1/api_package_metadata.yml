@@ -1,0 +1,53 @@
+{
+    "name": "1iop-meta",
+    "version": "1.0.1",
+    "description": "\u6d4b\u8bd5\u4f7f\u7528-go\u8bed\u8a00\u5723\u7ecf\u4e66\u4e2d\u4ee3\u7801-json\u8f6c\u6362",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "ssh:123.123.123.123/hello_world.git"
+    },
+    "config": {
+        "syncDeletedVersions": true
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1iop-meta@1.0.1",
+    "_shasum": "a520fcf5dba8ab3ba38b4d7af1fd192a313a97c4",
+    "_from": ".",
+    "_npmVersion": "3.5.2",
+    "_nodeVersion": "6.11.4",
+    "_npmUser": {
+        "name": "lianghaiyang",
+        "email": "1648718232@qq.com"
+    },
+    "dist": {
+        "shasum": "a520fcf5dba8ab3ba38b4d7af1fd192a313a97c4",
+        "tarball": "https://registry.npmjs.org/1iop-meta/-/1iop-meta-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 717,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJa5DqHCRA9TVsSAnZWagAAcQoP/Rcbdy0BxhDr7VbRtZVU\nb3HSYI/7DL2mdPKChw6nfg/jonf0aSpUMxGns6gF9Msn7M0iMX2oVjVKdUgC\niVN/j1lmixf6s6J978pZWYjuJoOdvMBvJorut7O9uP67tXGdSSYBLb0RHMQa\nTw1T095vO2hg4KHMJA7xV7OPNCWQgY6qq3jfZb6HCtebr7NqR765OWlbjHSq\n30FRqstc/orOdMB0vLx/t4Ztt667BelnirQhLT18ipVFAHb3z/S/tvPIXIhS\nRSVn1eQLHGj62335Jp1WR0VVBj2t96FXZXDenT9xHq38J/3ERzp8OndOPgEW\nc7sYJY9vNe+2Lc8VB+YM5CWlTKBjYqyk2oo9kRABNW7LjVmnhfU06BBS1SAu\n/0K/gG++hhheqK4nLpa6UnSM+wH8vOAUxZc7TNT8hQF65yTLb9nlaaeiN3l1\n6asGrpFDaiYzB7I9MXZFBPJ2HT551ukQLzMyUg0Itlwy2lXgX7fRV5cSQaut\nQ5NdbG8/b7I6vk0J+ourIJvswKkDKLBFR1f16XylL8e9OSu4ob0Wcl993Oc3\nAyKMZl9vP2ii34V4dES1K+v1a1LudRaQbv/mxab8TmAbshG4GiLBTNbOkVlj\nSnQARFYovCkLD20DqD/QfWQ/9QmDo2Si2SB2Lk+8SVqrIk2phUK1OcJdsQP3\nlKaw\r\n=E26P\r\n-----END PGP SIGNATURE-----\r\n",
+        "integrity": "sha512-QkuDAHStuAsjaj9aZf8+CXsJNNfUShAEryg4AvzxCxPB/vA6MXRA9Ybp+otpxCxdPbfHJJKNjez+Q4OVcjtt9g==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEWCwUbb/mhqffysRymLMxzvE0LxmaCLNgi8INASw5ibAiBT8tWpnSKzurwN/61CsePH3496bPGCYaUJUDD2wVYEog=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lianghaiyang",
+            "email": "1648718232@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1iop-meta_1.0.1_1524906631381_0.8579907146794103"
+    },
+    "_hasShrinkwrap": false
+}

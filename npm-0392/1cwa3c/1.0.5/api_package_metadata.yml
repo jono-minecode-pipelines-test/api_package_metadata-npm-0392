@@ -1,0 +1,45 @@
+{
+    "name": "1cwa3c",
+    "version": "1.0.5",
+    "description": "1cwa3c",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "brianedwards435f"
+    },
+    "license": "ISC",
+    "_id": "1cwa3c@1.0.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-LCZw4W4HOqm/p1xrGbWyPg6XnH/uJ4O/M6iIwgWkiglQ0wg03BUeX7iRjMEjyH7pYC9M4mCpS5NIqU0L3YZQYQ==",
+        "shasum": "9625793ec5a37cebbf2db0e663ddd526baece9da",
+        "tarball": "https://registry.npmjs.org/1cwa3c/-/1cwa3c-1.0.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 824,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHyHQLn/FDcIu7/Z+7lkNapqFpFGfTnWUzpVFLTioaaUAiBouL8q8HAWg+soOI+ddFNOnVR7vU8zdxPwcDd2B+5GXA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "brianedwards435f",
+        "email": "brianedwards435f@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "brianedwards435f",
+            "email": "brianedwards435f@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1cwa3c_1.0.5_1683404368119_0.7872591880913531"
+    },
+    "_hasShrinkwrap": false
+}
