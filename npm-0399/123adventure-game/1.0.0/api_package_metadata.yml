@@ -1,0 +1,50 @@
+{
+    "name": "123adventure-game",
+    "version": "1.0.0",
+    "author": "",
+    "license": "MIT",
+    "_id": "123adventure-game@1.0.0",
+    "maintainers": [
+        {
+            "name": "dania-nizam",
+            "email": "almirashah35@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "b721736cbcbdc891e784d10a26d9a32af35305c8",
+        "tarball": "https://registry.npmjs.org/123adventure-game/-/123adventure-game-1.0.0.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-CvMTFfrXC2RvxLH9VW9bQspbqdVvBsghguJ8BKoKMAwsT1UtAf0TN4k1nY7U3hWrJC68vj27/HaOYxMUTkNe+w==",
+        "signatures": [
+            {
+                "sig": "MEQCIDEAx8lYH+591wHsxTjuRd4vK5yNwe340YL477s7Av3ZAiACvjX4z8/BJuP9lQZlgrNwQLLS5hGxGRE2fqz7nz2J9Q==",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 23697
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "dania-nizam",
+        "email": "almirashah35@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "chalk": "^4.1.2",
+        "inquirer": "^9.2.23"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/123adventure-game_1.0.0_1718039513446_0.018913620296096",
+        "host": "s3://npm-registry-packages"
+    }
+}

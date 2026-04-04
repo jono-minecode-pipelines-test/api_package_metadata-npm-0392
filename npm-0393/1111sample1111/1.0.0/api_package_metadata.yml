@@ -1,0 +1,46 @@
+{
+    "name": "1111sample1111",
+    "version": "1.0.0",
+    "description": "sample desc",
+    "main": "dbConnection.js",
+    "dependencies": {
+        "express": "^4.15.3",
+        "mysql": "^2.13.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "testsample"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1111sample1111@1.0.0",
+    "_shasum": "46125144fd1b37124991d52c01e69f5023ae8461",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.11.0",
+    "_npmUser": {
+        "name": "nvangala",
+        "email": "nvangala@primesoft.net"
+    },
+    "dist": {
+        "shasum": "46125144fd1b37124991d52c01e69f5023ae8461",
+        "tarball": "https://registry.npmjs.org/1111sample1111/-/1111sample1111-1.0.0.tgz",
+        "integrity": "sha512-If/MhVpY5Sim+T24K26+tjGqymoVcwIVeHWUl3SO+V5RCAwXD/CIYzb/ZxxBzyIls6FKKWbonJQ/aBAr7tmuxw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCiczzTW7K1cBADndSsKMkOzR9DfbOusnTWc2yvsEHVkgIhAJGPqGD3Us6lAbAYcyUgLSpyFMudjXgF0ajZO8G3gv+k"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "nvangala",
+            "email": "nvangala@primesoft.net"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1111sample1111-1.0.0.tgz_1501156640939_0.14473865483887494"
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "name": "12-kt-adventure-game-cli",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "12-kt-adventure-game-cli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Kanwal Tariq"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.3.1"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12-kt-adventure-game-cli@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-lv7A/q4P86YeWMjfISbAO5qctHyP8gtFML2OdMXUB/stYepO/oX3AiIV7E4Gxa33+zlzo6q90+q7Qf1naSMfYw==",
+        "shasum": "cd3132649ff27c085d8a5ca0d5e3b8188fe07a9c",
+        "tarball": "https://registry.npmjs.org/12-kt-adventure-game-cli/-/12-kt-adventure-game-cli-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 18339,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFmXUUNEKcVswsF0zYzsyUC5dh8M3D/WxXeNy2JNDlVqAiEAp3vycNdWUYBmarJwEcKcsbc4RJWXhZn8Z9bLHhbDGdU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kanwaltariq17",
+        "email": "kanwaltariq36@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12-kt-adventure-game-cli_1.0.0_1719598960722_0.7150794384732622"
+    },
+    "_hasShrinkwrap": false
+}

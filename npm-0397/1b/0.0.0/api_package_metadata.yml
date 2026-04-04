@@ -1,0 +1,39 @@
+{
+    "name": "1b",
+    "version": "0.0.0",
+    "main": "index.css",
+    "license": "UNLICENSED",
+    "_id": "1b@0.0.0",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "9.11.2",
+    "_npmUser": {
+        "name": "o_0",
+        "email": "butshaman@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-BQlfPmlIoo52aYuouGl54FCGpgLZ2kTvKwNtbel19eVi2MRxmeNC2XtcptqrzrRuNi1iQ5/g+OXwVvnrkT6m9g==",
+        "shasum": "c4058517787a27daa1d2b14606410bab31d84928",
+        "tarball": "https://registry.npmjs.org/1b/-/1b-0.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 178,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcEhmuCRA9TVsSAnZWagAAJ8MP/0O19C9l7ZwaQGQlez0c\nqziZMlFP/Z2rm/H2kmQaoYhUtJA93URk/vfURTp2CKnDXs6LVMmAbAb3AmXb\nt43hoIF5GU5PeXHRzpjNH1MZo8k79llH6UIGIhPTIeLH+Ajhy48iiIlbVyfA\nYrC5+SLVBzgg6RVXuZp5tb/7clmodP5Crkfl6VKsupThrge1tD6G0In9n0L8\npUrp9mbY5Q3RDWuI/wT259kSn9WCJqmNhAEM91JcAAPkHmLl5nGedMczbU00\nYbUDxcCqpFgCo+0ImpTfJixOnbnOAwKK7I7Qk9QRHooX2pQ0jtaoD1icZkFk\n0QfNuebRcLxTGNuVBG0OC+Hp9Ji84asFa+6Or8NSYXXZkDoKjvgOrR3z10N4\nN5WsCM0AMZOXzNoH5R926NWg15PTvbnYPl+x/l8jfR6MUguUiYw/yMua4g+z\nP3GG3qbQsOOcAUG9Yd1z6TzNw4VzRhjy0jv02wmJ4xHDVajLp4UPUXePSi3z\nwbRch/khzpjljt4YqiVnJBEBJkiNFp8QLQzkUw1WWuN9FkxZNrJuRYOX+d9f\nH3WnVhfzWC9sfZNcAiUNRwB/YQ5W05NR2POuilPTX5DBGfToDzUnC0PBVgX9\ne3UOe3QwzzUu2ohnj70/zCbtbeWYprVyqyoZ5O5GSQlMbqIVpnAWqzz0htzA\n1Gbk\r\n=35T2\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEdlrCYkvuLpwqwFcaeLJDtT+p4TVrBP7bqQR36Z9QHqAiEA8NaJXFkLxX7kRWb3K4B47ZXABzMiRHwcmGdx2bukNE8="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "o_0",
+            "email": "butshaman@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1b_0.0.0_1544690094159_0.5681213350723151"
+    },
+    "_hasShrinkwrap": false
+}

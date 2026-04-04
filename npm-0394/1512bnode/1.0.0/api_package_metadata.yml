@@ -1,0 +1,44 @@
+{
+    "name": "1512bnode",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "1512bnodee"
+    ],
+    "author": {
+        "name": "yan"
+    },
+    "license": "ISC",
+    "_id": "1512bnode@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.0",
+    "_npmUser": {
+        "name": "dream000",
+        "email": "1025213225@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-/fScoxNMdCojBYpR6AvJR9RDr3wx8HPxbPiuagDEUtxAB7kEmcCy8ng46HWX5hdip6hg6FScX3oRv70GOGvX8A==",
+        "shasum": "aed7a9e60e365bc28574b8bfa4efb07a431576c3",
+        "tarball": "https://registry.npmjs.org/1512bnode/-/1512bnode-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC8bi+iraNFUJa/uEJ0DM1WCv+SjeoqoXfBSicVBs9P+wIgNx/sVFDfcPmpFDbXMamSa80GR91RGLBoFPLo9UecZLo="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "dream000",
+            "email": "1025213225@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1512bnode-1.0.0.tgz_1511857189928_0.3041547315660864"
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "name": "196-calculator",
+    "version": "1.0.0",
+    "description": "calculator wiyh typescript nodejs and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "196-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "muhaamad"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.18"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "196-calculator@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.4.0",
+    "dist": {
+        "integrity": "sha512-6FNSNXxQ63jseslN3E8AwwEAoLRFnQAg6iYy/6+y1EdTb7aOQUJbqZhIcZCM3ibZzPlaHnWRMViZPvICRHbhYA==",
+        "shasum": "3d3cea2fef6978b8e4c5881c70a29856d53f5c52",
+        "tarball": "https://registry.npmjs.org/196-calculator/-/196-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14666,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDeq5IM9F4EjCdjYaaceOcEx1DqKPoHaEhrEuSoJ2Lh7QIgZ5cHZ/nfPJIpHLeLt9U7ejEejRx6RE55yGg8AIbI1lQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muhammadsharjeel1",
+        "email": "dhmnaeem786@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muhammadsharjeel1",
+            "email": "dhmnaeem786@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/196-calculator_1.0.0_1713127272744_0.7323610203344835"
+    },
+    "_hasShrinkwrap": false
+}

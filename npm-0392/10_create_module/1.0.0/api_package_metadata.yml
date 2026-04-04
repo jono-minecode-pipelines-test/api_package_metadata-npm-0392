@@ -1,0 +1,44 @@
+{
+    "name": "10_create_module",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "10_create_module@1.0.0",
+    "_nodeVersion": "16.16.0",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-lG/Wgw7w7OIyc+OYjVoXIxutC7PUH3RETBpsD99fk4bu7AQyflEi0jAAiZ/a3mVzf4PO5jez8z7XTWFTYZJ/gA==",
+        "shasum": "7e0f6c003077cccb03463724b5d55a204f42c712",
+        "tarball": "https://registry.npmjs.org/10_create_module/-/10_create_module-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 327,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAhsM5vwLbqzOuQypZDkQRHlK+5K0IQMPfNMdHWNg2OOAiEArmfUtyyx3+LOsu/cnH82FK++r51jNDdq+2Mg5DXi3vk="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjCPfiACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmoo7A/+M/TMUZ+w0pwBM8j/WETWsm5Un1zxXhXDnrL3+Nc51mIBPiZM\r\nT3OZvCEKOcoHzJkE+I3Hc+f3/CkWWdbgUOueuuwfM62Nt55MrGnegHS9xUHO\r\n6f+WpLbvxtLSS8V4Y9ykoz+Zp4XCDhfg8cJjyVZcS1jYtAU8/ZEV3xJTW+Dp\r\nP72MioYP3dGLzCY3gCxNBDQSR2xArKmWMIl2hlxtIpo/hWQMVOdO15MxUYDJ\r\n8X6kEIeDnB0djm5v725Oy+pRFFjMLA+MvAI96GRp6xaK87gYJjEoSq74IL08\r\n1MtNIXNc71EIQ+qmD+Rm7ttTpnsjSStCupgShDpUuZGczLsaHNuYBc0UuwKw\r\nFTql48XEkQnDZRxR9imJs4NiAx+quCzP4BIrdU2SeFYw4S5DW3Bmy31RaKS4\r\nu1qfOZJEOhhFLSxATBOrUWept/lfvcOOGuouSImVJvMXYa1nYyxo9pqKlXvn\r\nmmYXsfnX1jYzhPxQSJyWft+u7hOJML5b+qI6v9ijgT6p+IQzPQBZuJEArn/Y\r\no2uPFo6m65Us+y4HscXs71RWq/LVepNaZ27KddAPfLpZ17yQWgyMT+poRA+D\r\n3DeYLMg+mrbPqA89cNkqpSM8ZfZm6TPzP1yQpy+7GCsVeN9IJuwhEKK42C4g\r\nIi133GFLNBGHLml0CDGPqDe46AKR2CIGPRw=\r\n=oZPx\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "lainhathoang",
+        "email": "nhathoang8c01@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lainhathoang",
+            "email": "nhathoang8c01@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10_create_module_1.0.0_1661532130247_0.20108642305632518"
+    },
+    "_hasShrinkwrap": false
+}

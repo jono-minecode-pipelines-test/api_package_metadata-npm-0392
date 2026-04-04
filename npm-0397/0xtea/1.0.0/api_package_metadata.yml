@@ -1,0 +1,59 @@
+{
+    "name": "0xtea",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/jokereven/npmjs.git"
+    },
+    "author": {
+        "name": "jokereven"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "ejs": "^3.1.6",
+        "fs-extra": "^10.0.0",
+        "inquirer": "^8.2.0"
+    },
+    "gitHead": "381530c15eba72084c07095b68f2f61ecaf82b81",
+    "bugs": {
+        "url": "https://github.com/jokereven/npmjs/issues"
+    },
+    "homepage": "https://github.com/jokereven/npmjs#readme",
+    "_id": "0xtea@1.0.0",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "9.6.7",
+    "dist": {
+        "integrity": "sha512-McrJtK2ADl9h3lyGg3HN5794dgWcze+H5qDrD/n66f33ghWkLNZAkHW1jTVaq8xTHxL9uaqz63voOJoqjZ6A3w==",
+        "shasum": "00dcc2857d09280d26a026eca20272daf59b8145",
+        "tarball": "https://registry.npmjs.org/0xtea/-/0xtea-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 400,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD+ClVBDyC2W4Ff2ImdMpYeDzY71yN0wmvHl0atTpis8AIgSQ/Hw+xBohl8nuKMamP2CAoxJdUnc0XYLuhcR8oSuh8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jokereven",
+        "email": "zjing125.cn@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jokereven",
+            "email": "zjing125.cn@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xtea_1.0.0_1709969479196_0.9988872134144824"
+    },
+    "_hasShrinkwrap": false
+}

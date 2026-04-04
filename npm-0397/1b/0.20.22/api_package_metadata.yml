@@ -1,0 +1,39 @@
+{
+    "name": "1b",
+    "version": "0.20.22",
+    "main": "index.js",
+    "license": "UNLICENSED",
+    "_id": "1b@0.20.22",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "7.20.6",
+    "dist": {
+        "integrity": "sha512-onip2p9kNV7PYA4ZyJpUtoWE8UxEo2Pu/DvpagtuXpivQBuYi9gL1x6uqZZ+EAjZQvBeK5woW6tWBuvbLoJOCw==",
+        "shasum": "f1ade77a60f88406e42010713e226220f11c7947",
+        "tarball": "https://registry.npmjs.org/1b/-/1b-0.20.22.tgz",
+        "fileCount": 5,
+        "unpackedSize": 5506,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJiB5/fCRA9TVsSAnZWagAA79AQAI2ThV0nTx00xM5snuN1\nkOZqKpSTG9uFra2io/0W6MQ7jgHFHbO0LFM3KwmiEzGsLGHhUvmTIbcMP2Bk\nzAs8y5+ghHib3TdGviCzTO41YxFd0th8BOIXtOy4kXzR4W6mqXhijucPAyP4\n0ybC/tua5a9BW8CsL5G9JngNUapzYcZ9iM3FoNPHavzN6xRwWZS7A+wnFyaL\n2VthHmcbDZ8ZQ4GbtGfxXEzlezXCWR3WP+0oxouYRPhCtN7dYHoUeK4GvNL0\noNxWZKmyWXUOOWhJdN3M6Hf0Hhx53iSbKjapQW0IE6JyUTOHsHOZxQK+EUOu\nPJkDG8tU9/rlAcNiIWLJoerfYauIPRrz24LsyaYkS8zxwiq/i0QaeVx1C3vz\n90jt1ZBpSeITtGj1xnTS9kzOpbaNj/FwwzP1zNH3HEHkOPD1qm+cXlVqgoPt\nxgwamqBrTEt0ojAjsAz18SIpxp2CSbVuZFQxzgt1bRPJTRjc8GLG3gwvxpl4\nM4hr56HuBRdw8CcRWp+G09G8uQp69LFFQVZFS+/Pa07IDARAUBOCEu4qsWFx\nOk7/cEDS6BqbzFF4JQUp+Wc7Ks1JgiZ3NCw3InF6wxDsfuo7ctYjBWYoA4ht\n9XXbA3gA8qqb1z6/zB7yrjPeW3vgnI82YJ+HPFsKLP3Ti5iV4tRm7/uPqXzX\nFFhj\r\n=npdR\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCID1y4gdQxo/efi/T61D2Cy1QaDd0Xi+lTwXzLjRZwYPRAiEAgtT/c75agw4nr/vQmlkg5TwZZx70OvwpzL+sdCSfmN0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "o_0",
+        "email": "butshaman@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "o_0",
+            "email": "butshaman@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1b_0.20.22_1644666847053_0.7451214887396471"
+    },
+    "_hasShrinkwrap": false
+}

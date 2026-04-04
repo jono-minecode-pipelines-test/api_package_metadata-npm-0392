@@ -1,0 +1,46 @@
+{
+    "name": "12_npm_demo",
+    "version": "1.0.0",
+    "description": "This is an npm demo by: DeoCodingTech",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "DeoCodingTech"
+    },
+    "license": "ISC",
+    "_id": "12_npm_demo@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-XE/b7faqpAhZFGNZT0gm4Ks3TNyJLAe+8dnIl0cRjN47XJLLWylKyBUrWMQ78dz5ifHc6e1MF+EL7gLHQgj3WQ==",
+        "shasum": "a392e1010c05d29ab5423fab6524758f8a98281e",
+        "tarball": "https://registry.npmjs.org/12_npm_demo/-/12_npm_demo-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1225,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICxxBKWDBn98BBRpRwaU5ej58bCcwR+2TOZnDzgrnzx6AiBmrIc4TOu/0+aisxQMKJhZfMiq46pU8TjS5CMftSLwQg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjyCoSACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrAAw/+PDDYt4DVlAoBMJ+j27O0ivgHq3qlGpizYqDFuGWus+E9pT5X\r\nfybGmCs2ytsSKdmFFjGML1iFXOsPHkgq4zAdb8b6Py+IwcWdEBPAvh94y+5Y\r\nFl8garlPlSEZOBeI2xZDKoJDnbZ3F6hkjnmSz1S/XoBsOZnQPi68LFxTNqWJ\r\nt7G4rr8CrhnurxzAHVLj/btUNP8b0ePoG3LT7qjVLHgmIAWkx5KQFn2E6gMS\r\nzy16D4cJRD39ttNroG8UJOh6N7yQOpgbFvj9GYx2XzRll/r2sIiInLCHUAmy\r\nv3cvy9nNJJN0zJAAfKX/+Tseui644qxZ+f6WUqC30W/EqgQy37vf3lYXqW/J\r\ngJJmGY9BUvYh1PkElceDfds+FTXVuuXz1uVP9EeargNq5XEGvUwjKI/Jl8W4\r\neI90DNqjcDlCK9g4pM7ol4pyrfhrscnEHjJBcv4jRsaXDt5Kf5bhyZi140Ky\r\nQj4LIoQmvovLGVwEde81KMGxI6N3czaUGwk2IAIbP4H8+Jy8xOkMfOAxx6to\r\nyK66tHDKbdbgjZXEQF1RqZAbxaVDhG4vjxpEuypL+mcucuc7CqvZ788ZNbOz\r\nL1OvQN0m73abCiV62imr8HfMJ2QZuHEBzk4j+UjS/mUZOx6Q/QrWZPHJ3HRU\r\nzz6zmGf0PeI7BjalYBcpHyn3UIv4g/nSqPE=\r\n=3DaB\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "deocodingtech",
+        "email": "funkyoliicao@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "deocodingtech",
+            "email": "funkyoliicao@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12_npm_demo_1.0.0_1674062353863_0.5727118775316506"
+    },
+    "_hasShrinkwrap": false
+}

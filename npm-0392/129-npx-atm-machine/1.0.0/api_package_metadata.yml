@@ -1,0 +1,54 @@
+{
+    "name": "129-npx-atm-machine",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "Made an atm machine using Typescript",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.7"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.18"
+    },
+    "_id": "129-npx-atm-machine@1.0.0",
+    "gitHead": "b7e8a3586006a9376874e4380c7a3b118d107598",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-pxgFB2hB/l+rXU+yhsa/IrKMqAvM3xk0BhBdY/mUPAN5TzyOaHhhNylY1l2mr2uMYMUbLDtMYXMRWUu31pGt7A==",
+        "shasum": "ca42f8e65a243d0803f282cdb5895b646488960a",
+        "tarball": "https://registry.npmjs.org/129-npx-atm-machine/-/129-npx-atm-machine-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 15698,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIC1gIFIAzMaHkqtaq11ejDUCSsDgnpRr18tXEQpuHJJqAiAt/RJ63RfT8k4QkJh3aNXddHKFEJoNCdAVzCMN/mgoPg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "manahillnaeem",
+        "email": "manahillnaeem453@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "manahillnaeem",
+            "email": "manahillnaeem453@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/129-npx-atm-machine_1.0.0_1713359965993_0.018517724927266777"
+    },
+    "_hasShrinkwrap": false
+}

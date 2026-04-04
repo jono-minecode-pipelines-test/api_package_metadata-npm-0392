@@ -1,0 +1,45 @@
+{
+    "name": "12.2rkao",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "12.2rkao@1.0.0",
+    "_nodeVersion": "10.16.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-yKeqTIsmnwLZuAwxaNV48ujwXsbcfNi8BzUU3TVUgNNQZajM96y/XGb1tyBB7y1CZL1Gqo/bITBTQYqKSbxDjw==",
+        "shasum": "8565348e15451e2b206843dd6d19ab5d0baaf26a",
+        "tarball": "https://registry.npmjs.org/12.2rkao/-/12.2rkao-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 270,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJd5F9ECRA9TVsSAnZWagAA/hQP/joGbrcEfUT33UPApMs+\nJlRU75OjRRiJuKydgxWvB2TUq/zEpM2dGSFInHlGhgJN/HIU+4DIfKA4ON+X\nwyb9SekWRElY4bixX8AkwEkCFGoeKDXnrz7HTD9z5QISH+c55VOCgay+00Em\n2Wpo1kc8pfgAdMNixBoh54mnprls/OIzPavfxH09eqUpO8yfie09I21NsUyp\nY6HVtx0RauzAKFSUtQwbxCwVPyUHnn7NRx+FVv7vU+ugesoejQ1q5oU59QJ9\nTn8NQ52kRVIQDFAE9N+trMkuld7dn3id5OQK8N0c3ffcPQhZy0S8hkMH96Oz\ncSkEZrmD+jmKwXE3aab2nDJaZQ+78MqnGNkK5fucguNm/8E4doV7XG6d4E/Q\nscRqpEG1gBU5h5iZH5jzBpkDbW0E2zsLzSCu+3B38pv2yE/+wkLSk+1wUIpA\noBAv1SkSCwMl77PUhDQ59UfoGHeQQDR1d6Cv8wew/e6ig7X0UH85jR9gb4vk\nK6xXuHY14DXYLfILGwgjtXtSbnZYSpsbmdPARgH/6cZmqzhWRTd+pwJ9smDh\n5hJ9CMH8D0xKE+pEuOMD10qTT1ovUKzu1O0OeOcu3erNzRBmKhqYY0zzA1DN\nH9rT+QrLQPRPI23jtZi6F+9HK9VQH2K0Vi6JdqW4rFNwkptDb4Xs65VaC4kN\n3ktJ\r\n=TmGj\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHOeA/mWxxaDz4k0GvJSIBhyIpjw5etGm53yNp6DfU3bAiEAi2/qgJhJRrNmGvpt3Vg4gfDTboXIPayLG7KsfUl6C3w="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "q313138958",
+            "email": "313138958@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "q313138958",
+        "email": "313138958@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12.2rkao_1.0.0_1575247684095_0.737723953651402"
+    },
+    "_hasShrinkwrap": false
+}

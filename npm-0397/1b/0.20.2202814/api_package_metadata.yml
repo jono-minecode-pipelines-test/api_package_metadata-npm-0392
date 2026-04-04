@@ -1,0 +1,40 @@
+{
+    "name": "1b",
+    "version": "0.20.2202814",
+    "description": "\uff4d\uff41\uff4b\uff45\uff53 \uff47\uff4f\uff4f\uff47\uff4c\uff45 \uff53\uff45\uff41\uff52\uff43\uff48 \uff50\uff41\uff47\uff45 \uff4d\uff4f\uff52\uff45 \uff43\uff4f\uff4d\uff50\uff41\uff43\uff54 \uff41\uff4e\uff44 \uff52\uff45\uff4d\uff4f\uff56\uff45\uff53 \uff53\uff4f\uff4d\uff45 \uff55\uff4e\uff4e\uff45\uff43\uff45\uff53\uff53\uff41\uff52\uff59 \uff49\uff4e\uff46\uff4f\uff52\uff4d\uff41\uff54\uff49\uff4f\uff4e.",
+    "license": "UNLICENSED",
+    "main": "index.js",
+    "_id": "1b@0.20.2202814",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "7.20.6",
+    "dist": {
+        "integrity": "sha512-cL8vJTjmPkEk+m5a9UkWlAPHg6dWsw7GiHXppGJJqjhLQFyzMSTj8eJiRufoCxP9ekL58JFtxlnAASuBwlhauA==",
+        "shasum": "708fa99c50e63673384a1e344ca05d7c2dec9123",
+        "tarball": "https://registry.npmjs.org/1b/-/1b-0.20.2202814.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1741,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJiCNgNCRA9TVsSAnZWagAAIWYP/1zLOQbZtTyQLojei13e\nXccPegy/2pDg1EUEiaBN7n3Kbd9PTXzXOrxaRppwaC4lWN+wQPT3ZwdcjKXC\n9y6seSfOdUK/t1Q4ZEG7BKHE1NFIyLJMv6DAYcnCfOHP0Pe2V3gQ7WM1Qz1w\n18kRLQXf0WyiAxA/rI95pdDSRZNido1rATglYBMPrj/tLT+04FMP4g6AoIkO\nJ3Moj6LjHr20yXJ6cF0+XzjLgM2ug1uBed0opmsMEeoeyucJ5S4IvqnTH4t+\nknxE+lKEo779ymQZU6gBhH4ZTjswhr6Zto8GK67BMuYOfF/ILiZPidSSgOWF\nSW0xTQlNQ0HZou4iyfE8/DxuUMx4dM6eNJdsJpD1emSFCoW7U51lLf9qjevs\nP2+DFrWQSvZZkbGUmHCqULOaT5ezask8yYr8jAA1lYkDzYB1YErup0lAU8Fl\nTr6zSmDEBU26e20rqPWdrx83TAxgB3T1M3CaYdQxG1Eecgw8f7SM6+IrlWC3\n70KAU0pjJMqjILXLkw3sZNjQZAbFmlCEYHB/zlmKEQ+kOfgO96MjLl/pOZkn\nJBYcAUTZMcLnxfjL1S96eC3atdOgOpYWbU4cGqYD6E4n9NnpoQ4vx82a5RQh\nJ6HsFeKaBGvOrvWG9UjRbwFpLHyTfE6II+BPMaAnKF6rephlnGrSFcAENgD9\n9yTU\r\n=Fyl3\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCu8qTLpNbsKur6z76RmkY1icsLjDj6ZM5C+ASo1HRVdwIhAPmC5zc27ZdL+e6OuG+qnqAUDLhAN3kUE6DgbM662EGr"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "o_0",
+        "email": "butshaman@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "o_0",
+            "email": "butshaman@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1b_0.20.2202814_1644746765828_0.7045631992325254"
+    },
+    "_hasShrinkwrap": false
+}
