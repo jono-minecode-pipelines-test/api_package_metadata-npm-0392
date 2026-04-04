@@ -1,0 +1,53 @@
+{
+    "name": "007bmicalculator",
+    "version": "1.0.0",
+    "description": "it is a simple cli bmi calculator.",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "007bmicalculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "A;liza Abid"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "007bmicalculator@1.0.0",
+    "gitHead": "123c0926b56e0ec0d0739803b10606491cc0582e",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-6+sQk4Dp8O1O5WFwAlIVOGFhr6gd98CHXKSuXyBeyydHNIa0q93y84N2Z4QHEfCnV9ND0oHQfus50DmxkaOE6A==",
+        "shasum": "4c67c2a18a6ef0507f012e5d9ff6873c33abad4b",
+        "tarball": "https://registry.npmjs.org/007bmicalculator/-/007bmicalculator-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 13586,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIF5tlJZi0Np/4UpSiM873npDt1T1v+c+n1SNn+lAcIFcAiAViaAtiMoAzxxY1JTKeC9nJtjeCwdd0dCrRyvw8SfIZQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "alizaabid",
+        "email": "alizaabid09@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "alizaabid",
+            "email": "alizaabid09@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/007bmicalculator_1.0.0_1713630734063_0.3995265743431149"
+    },
+    "_hasShrinkwrap": false
+}

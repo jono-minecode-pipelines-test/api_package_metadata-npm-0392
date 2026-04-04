@@ -1,0 +1,45 @@
+{
+    "name": "00mjji",
+    "version": "2.2.2",
+    "description": "00mjji",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "charleshill72sa"
+    },
+    "license": "ISC",
+    "_id": "00mjji@2.2.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-tcLIcKB1OBLYovGDBPPCMD2sHvbIgoOAghUmmH6QRBPrw/5frnm5+sFADyIAlToSQFMBruL7QbwHikuWNZAh8A==",
+        "shasum": "5a0a19887ef9e88137b2cf6688e2584de0cd0d70",
+        "tarball": "https://registry.npmjs.org/00mjji/-/00mjji-2.2.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 773,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDG1XxQjm1Lw4XsRLLsgNgcO8Ok6RFR5JnXrrHsZ8zbOAiEAgwEYGhKyo3E0JFis9hqY0mG8Y9M9UVwJ3fn2H19yIps="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "charleshill72sa",
+        "email": "charleshill72sa@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "charleshill72sa",
+            "email": "charleshill72sa@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00mjji_2.2.2_1683485114894_0.6630280481786714"
+    },
+    "_hasShrinkwrap": false
+}

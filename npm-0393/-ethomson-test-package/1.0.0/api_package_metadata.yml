@@ -1,0 +1,44 @@
+{
+    "name": "-ethomson-test-package",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "-ethomson-test-package@1.0.0",
+    "_nodeVersion": "12.19.0",
+    "_npmVersion": "6.14.9",
+    "dist": {
+        "integrity": "sha512-zzmRXqETdDw8TPHZMy1voCalFcmu9/GwYX3xPTy2vZaKFI2SjHAOxeMG1vjwalngnGaDPr+hZzTUvs9B1nm+Bg==",
+        "shasum": "7b25ed3d335aacf3a7bfe1ce1ff46f860ddf35c5",
+        "tarball": "https://registry.npmjs.org/-ethomson-test-package/-/-ethomson-test-package-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 218,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhHXLPCRA9TVsSAnZWagAAp2UP/i2sXHjh4Mm6qYAPgUTb\nXS0Xlh7BGyvuNKfYO0FkM4CMAgu6qtkQ5W9AAy8FZ9Pn92euv/RG36lRQB5D\nNUnd0rDOttl8r2adnTISNJAbtMdGKegvmrDYX8aCVMDVa2THychNR2pyO3QY\n1Db7x/RZAVlsSDjYkyo6JwTeXPiVYsukVuYGeKrSAb9+ya8BjJCmOTRixTha\nukGEpGK26Cry6QvT4N1tKisaFO0uuptawLIQb80ZlXAtDzM+eLshfWwkHdBh\nR33cO3NKfYcxK8eavH+vlrq2l7/Kn0xZuC+7ZyaXVTPAQkRbmRywVnuzAgXL\nzAwICvqe5HTo5GfoRsX2VtjDRYMUuh4FIibWEF/6s9ZrboSL1pslgyGBp3pM\noVTcBvADsznLS3yOH9fgi+n2iA1Phamx/9gXiUpwXZgVgjYKsAS60BLOP2Te\nlaVe0OFCdMLQbmcwCsR6HsYj5VWIfZ5peJeIpt7AFK3Uvd2TPLGKP+1mvkvh\n6OAeOZ/oEar0jilzdWAyzwNgYtw4PFeKhJ4/D6v7bRDU/ep/9apC3lzubU2P\nTdrOjiOBPD1L0FjcUHAbmy3ent+iIsvokqQKV5GMW+8ldKBAOIBVi0urKWf+\nMtcohgbuI107oIPtMMKPaC02cJBtmabP39a5S1VoOft2+mxk6IQqj94wjaaf\nM7EE\r\n=66IN\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICsRAFqUKA86YODtqo+B1JaN4FDyDx/1K4UUja0FappvAiAmMGjhedoDkPC1C/DS3EUJD5xwciRFQJHI9VitUdRl6A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ethomson-npm",
+        "email": "ethomson@npmjs.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ethomson-npm",
+            "email": "ethomson@npmjs.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-ethomson-test-package_1.0.0_1629319887424_0.664167320820028"
+    },
+    "_hasShrinkwrap": false
+}

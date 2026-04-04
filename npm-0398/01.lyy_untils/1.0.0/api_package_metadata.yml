@@ -1,0 +1,45 @@
+{
+    "name": "01.lyy_untils",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "01.lyy_untils@1.0.0",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-hMpJsEq6bhuOh/iW/Ar3e9popoLMJS3MgI0JT9Spl6sWXM/eKKKLEGrQ+V6h6cxfbe/kk3174g5HUtLqAtCWFw==",
+        "shasum": "bdd1bc2e46988eeba5240e8ac2bf8949263ffaad",
+        "tarball": "https://registry.npmjs.org/01.lyy_untils/-/01.lyy_untils-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 623,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBHa6zE6/94rZR3h1uYT7fgAO46aoQo0wh4fhe/AczY+AiBlcfbJ8W4s14+87P2Ax7rG85OL8TkGcx2erCthF619GQ=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiwDEbACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqXqxAAowOoidBVcioH9tAUouhVab3Bj2zDXRMaPWn7d1JS8kSggdxd\r\nOZFWl+7cqSJoyGg9FPXa62YdwBJIaMjHPzDwI8aq3uVEPzUzu3yzs3cMsBof\r\n2ieovITeeAtsOHkKh+ecwNauwXrF4LHntAEsugx35R14Ye4YnmLJtIlaHHZe\r\nWFG2FJXlPDKMc3fxhvWYQyDOkDCoq+MhS1+nyd9XuYFyOYC8fIxs+n0KwSeP\r\npJd/Y/WDtI7UKn37BKkAjFHz5zGVKinwO1KYuZVJAlJy/qdWtoyNFbFKNmCQ\r\nw7yClGWZouAGKmMFnnptzDBKG+7tB5ItOqFGZ5CgRCp77k/1o4UQya+BiLb1\r\ns0y15Jty3Tigue5Gh9aUBfzGQL8Zp2Masct5dJBQNseOZgMu//9Y1wZ3j3fT\r\nqqzzlib9Vnv8R9OEdGANkx/oao51aTEXkguS0oUpUFPwzcA8R4mZI4V4vuL7\r\ndoJjV+ve6JdEO7WPPBDrTeP50YIug60PglyOYWctEOWJRmo+wV1Cmr7Vd6MU\r\nMNrnc1V1YOO7SH2y7GYt+hBroxGMLY8/PKxV1zuCtNDgWeR53xAG3ZWFmFgZ\r\n/Jfl4zX3HnRA3J+dS0sX5wcJkk+5IMGO5BtHirG/vMtGbXOq4Y05vKrhkdkp\r\nD0RlHbXvkKVLRiyonhi0s3uhZd0w4ObfxIQ=\r\n=2EuB\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "lyy_youzi",
+        "email": "2731972289@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lyy_youzi",
+            "email": "2731972289@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01.lyy_untils_1.0.0_1656762651544_0.8304090048320723"
+    },
+    "_hasShrinkwrap": false
+}

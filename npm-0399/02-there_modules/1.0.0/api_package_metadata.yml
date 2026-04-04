@@ -1,0 +1,48 @@
+{
+    "name": "02-there_modules",
+    "version": "1.0.0",
+    "description": "",
+    "main": "02-index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "02-there_modules@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-PQWomNyMI6dDnsN4WGys42FjoPeEvf8vAdjIprCnW1Zau/y82aolgFbI9Rvxiz3XgsuJzO9JI3lado7+9Wk7EA==",
+        "shasum": "1a108e015e518c4e06f6baf6ad249c5b33371707",
+        "tarball": "https://registry.npmjs.org/02-there_modules/-/02-there_modules-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 685,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB1j6RELiV5Af4tkbzEjMPLuaQMttYpXk0xrZtf8MbTAAiB4DO7lR5jKxCnUsaQVauWh5ILEtl+o9AhWmrgNt8Hf8g=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjrlBMACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrbNw/5AF0B9G1+Tc4Z71jg2zOuLefNFWkIOjUlpO68ODKtssG0AOT4\r\nqvgb6BbYFApYI77UoxU8OHjRArJ7eXFNE8qGbj+6a5VIbv99sSsclaLn0iE6\r\nshnhwgO5Sme3DAs/thSiBjaciB+IYh2uT9X2MN6LLGok2qLfqQFbVDDg6z/h\r\nRt49Y614vhNE6J2cdZynO4bGd6nTxKoNKI58flFdrn3zk2tbKt77TXFOfrk5\r\ndqDZ9nX2u3i5+EhfsJbWGnwjjegSW1rpAOzS6cQYQH/86QqMQKs4bz1gyb4F\r\nl5kT+XzbAvl7PARoiSHMV4gWzHSr5kQwuGEb0rcRRs0TU23RBzWmWD/nDO/F\r\n99pWJDR8AM1a338nTYVmqhdtF5FRKjvdsmfR51qLeGUJdWdGR6Q/Cv5ugYuA\r\n7TlY9dtqGkaF7P1VGs7ykW0yj3+2nIx7FklnAAFjBT/u9hVcfLBGw8rtvegJ\r\n2Q3yd47aJL5AWOzu9oTw8G4/NhCAkbGbsZbehSAL7MLFqlLZn+bpOsbyRMxo\r\nEYWtsR+xNzc0nEXNp+qki4upCp8XdyzDdSXmv9rMXTpPYQZiuWOj/A0oD1Oj\r\nEqzkKfUkA2iSYG4ADIHY4id3GUKCkw07ylm9xZ6ugZn6P7hktovRZNKmjTIP\r\n/+qj8jGfpyT1dax32/cgryJsl9iTeYNbyh8=\r\n=yTL6\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "refuel",
+        "email": "wf520kiss@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "refuel",
+            "email": "wf520kiss@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-there_modules_1.0.0_1672368204431_0.840090361926827"
+    },
+    "_hasShrinkwrap": false
+}

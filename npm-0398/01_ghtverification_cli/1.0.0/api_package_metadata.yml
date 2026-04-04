@@ -1,0 +1,54 @@
+{
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "name": "01_ghtverification_cli",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "01_ghtverification_cli": "index.js"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "this project will verify if user s entered name is present in today invited guest ",
+    "_id": "01_ghtverification_cli@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-7yAxH7Ca+VbS2DeS3goP+ttns58TyQN7+tzXB4858YMfflhyghxZ+VTDlPaYvyz7eeS/cqWg/pbBTPdQ1Ut4VQ==",
+        "shasum": "444228c48b1aadd12855fd4a670cf989cd6bee45",
+        "tarball": "https://registry.npmjs.org/01_ghtverification_cli/-/01_ghtverification_cli-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15289,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD4px2EnpDQSDbAqEVxYOKIv6udJzbpoFriL2B3UxArDgIhAPA2O6yuRlOjZkwQGCcYapD/ZWKPfENDzOlPLb/FJfkI"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aqibmk",
+        "email": "aqibmehmood1847@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aqibmk",
+            "email": "aqibmehmood1847@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01_ghtverification_cli_1.0.0_1716535605049_0.6202152337336124"
+    },
+    "_hasShrinkwrap": false
+}
