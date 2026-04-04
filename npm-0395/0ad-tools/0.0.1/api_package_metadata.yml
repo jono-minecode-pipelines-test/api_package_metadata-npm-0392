@@ -1,0 +1,83 @@
+{
+    "name": "0ad-tools",
+    "version": "0.0.1",
+    "description": "A simple helper for 0ad extension development",
+    "main": "index.js",
+    "scripts": {
+        "test": "mocha",
+        "lint": "jshint index.js test",
+        "preversion": "npm run lint",
+        "docs": "marked-man ./man/0ad-tools.md > ./man/0ad-tools.1",
+        "postversion": "git push && git push --tags && npm run changelog && git push ",
+        "postinstall": "npm run docs && npm run setpermissions",
+        "setpermissions": "chmod ugo+x ./bin/cli",
+        "changelog": "rm CHANGELOG.md && changelog https://github.com/sebs/0ad-tools all > CHANGELOG.md && git add . && git commit . -m changelog && git push"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/sebs/0ad-tools.git"
+    },
+    "man": [
+        "./man/0ad-tools.1"
+    ],
+    "bin": {
+        "0ad-tools": "bin/cli"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Sebastian Sch\u00fcrmann &lt;sebs@2xs.org&gt;"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/sebs/0ad-tools/issues"
+    },
+    "dependencies": {
+        "linger": "0.0.3",
+        "marked": "^0.3.6",
+        "marked-man": "^0.1.5",
+        "commander": "^2.9.0",
+        "prettyjson": "^1.1.3"
+    },
+    "devDependencies": {
+        "child-process-promise": "^2.1.3",
+        "changelog": "^1.0.7",
+        "chai": "~1.10.0",
+        "mocha": "^3.1.0",
+        "jshint": "^2.9.3"
+    },
+    "gitHead": "9d37e564002aa2c55e32dc8bd1e12bee7ef946e6",
+    "homepage": "https://github.com/sebs/0ad-tools#readme",
+    "_id": "0ad-tools@0.0.1",
+    "_npmVersion": "6.4.1",
+    "_nodeVersion": "9.11.2",
+    "_npmUser": {
+        "name": "sebs",
+        "email": "sebs@2xs.org"
+    },
+    "dist": {
+        "integrity": "sha512-AsUyyx/tpBYCW66Mrt1xXWDr3VtawednMUhuQUcKIQGECtk9tF/ByHf6cktyC5TwhC7e8Vc9NLNz+wOGJYi4Xw==",
+        "shasum": "3592db3db20c9109565b78d5b22cc9c923289e8d",
+        "tarball": "https://registry.npmjs.org/0ad-tools/-/0ad-tools-0.0.1.tgz",
+        "fileCount": 14,
+        "unpackedSize": 6900,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJb7um8CRA9TVsSAnZWagAA/FYP/23S+bshGkvYfwv1JBdi\nYVZOghiPP4wFVn8NB0e0vHJzQDXfCn2l6/1XEj3Evbk7lrpMQtcUwr8yMfGu\n9qkXZasTmioowMbtOO0SgBBLZGVgVUXD0WmvNWbkBf3L4F9xoj6MNyesmTBx\n8na+neaPmd/3R22IAWD+eXDzBQDHcXfNIWqyIH55pxKi4bkQP6urD143gQpv\nnjehvTBCvPKDZbdTCcQSCv5p+FOSXq1KfVH+T0jZktF1FCVUj96aGL8oBQ55\nUHb5MEWogpTdvTvM8SIfN6337oukOXPn5uJXPDDbYbln+CacSI3u3CY8PmLN\nBVeHE+vXHyD9rp7Vgnr6Ogz17y+Xe41t51sLEYz46BqDj0n9n7TAHiTzffOt\ngRKswf2PxUCKXOy7lqNE+9KS0TjAq5b4iEC7vJ8WE0FP9tnXxqR1clOWWyhz\nHp6RjhnZ++4H7eOKBNVYurVFFUbuG2C2iZmW/a4go7WqGHPR2h38BINLrYUs\nLInLsiyqE+B5W0pa5/HHIVWGcl8Stch5GfRYrj/ydbABAV5jPzgZHdxpORRz\n8no9x9dsvnsDiNr4iVB4GeKlUv05s48GjGud/M5Psd0Vxjs+7uVZtHDxPoe9\nSyAuk5AeyYxUFN2U11TKj4vyupligYby7I/zOv4gMz1gVwPeXwilqOIgzxsW\ntiSJ\r\n=qik3\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCID2VpxSAZ9B4ReiTabLR2ZvvoxbQV94yVBh2JDBLwBoJAiAVG+O2W2tvcaI/Q/8oP905CafOMeozM4CjcT/Hdyxouw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "sebs",
+            "email": "sebs@2xs.org"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0ad-tools_0.0.1_1542384059557_0.9355926457029236"
+    },
+    "_hasShrinkwrap": false
+}

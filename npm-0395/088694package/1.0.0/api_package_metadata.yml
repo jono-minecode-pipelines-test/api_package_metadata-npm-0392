@@ -1,0 +1,50 @@
+{
+    "name": "088694package",
+    "version": "1.0.0",
+    "description": "this is my own package from 088694",
+    "main": "index.js",
+    "scripts": {
+        "test": "npm run test"
+    },
+    "author": {
+        "name": "Hammi"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.21.2"
+    },
+    "keywords": [],
+    "_id": "088694package@1.0.0",
+    "_nodeVersion": "20.14.0",
+    "_npmVersion": "10.7.0",
+    "dist": {
+        "integrity": "sha512-UWuSTCWxVVdb2tERYl+g/FPxvS1Oqr+IzHZDSd9z8dW1kFUT+LJFmjFoZYOS81yg13UE+nti7tRIY3EHsQ92zQ==",
+        "shasum": "ec55c5ba6acdb8173e65801ce6f2baa4a3f10c44",
+        "tarball": "https://registry.npmjs.org/088694package/-/088694package-1.0.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 189794,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIEniNv5MJleLX5VXI0M4dJ91K5JfNZum1ZJLiefgPOisAiAgJ+st8rxJOowJTi9fhn40EPhnVDsZ+EBOLbqDvovO7g=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hammmii",
+        "email": "wietpiet05@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hammmii",
+            "email": "wietpiet05@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/088694package_1.0.0_1738228281551_0.290985469520636"
+    },
+    "_hasShrinkwrap": false
+}

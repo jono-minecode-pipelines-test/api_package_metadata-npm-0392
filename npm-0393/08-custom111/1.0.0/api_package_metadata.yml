@@ -1,0 +1,43 @@
+{
+    "name": "08-custom111",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "08-custom111@1.0.0",
+    "_nodeVersion": "22.15.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-Aq3PXnvbsZL5q9sBlmUZF30LI/LObMIGSQbxDsaLX4TEWUldgq5CTEUqaholpLBAsoaOnjPm0Tk8gFnQyriW5w==",
+        "shasum": "b4c8a3a51a2f7956bdfcd4e4624ad136d704ef43",
+        "tarball": "https://registry.npmjs.org/08-custom111/-/08-custom111-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 388,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIC+oPjYh2DR5/jkaNnWQ9CMbw6h3W3npuWphWOHMZ/7FAiBxcHU7rUvef4IWenOodJnRusIAbD6pngoq6ykS5XdR9Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "dashuai1234",
+        "email": "1013550238@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dashuai1234",
+            "email": "1013550238@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/08-custom111_1.0.0_1747380193577_0.2139895173205062"
+    },
+    "_hasShrinkwrap": false
+}

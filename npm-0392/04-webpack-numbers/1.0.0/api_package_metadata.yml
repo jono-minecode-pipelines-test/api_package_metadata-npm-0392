@@ -1,0 +1,51 @@
+{
+    "name": "04-webpack-numbers",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "html-webpack-plugin": "^5.5.0",
+        "webpack": "^5.75.0",
+        "webpack-cli": "^5.0.0",
+        "webpack-dev-server": "^4.11.1"
+    },
+    "_id": "04-webpack-numbers@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-cD0WoMZSyFa3HgETm7rcccls1KsnkvEw4JHojj+higqsybRxw8L2n/kpr4AoNVfdnRhGxqDdondTu+PK3cURwA==",
+        "shasum": "fcf5cb1048703566cb1a3e6d7184b3b5e13420a6",
+        "tarball": "https://registry.npmjs.org/04-webpack-numbers/-/04-webpack-numbers-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 8017,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC8+CCE/vyXyXdtyinEHdR0Fqi0s3Krty+XqPZOhd9ZIgIhANQlYdpLz/pzpWHYD2ro4dODcOu3cuaQ2za9jA6hUncW"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjhyolACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqvIQ/9HAYL1bdkIqVWwaX9woKbkJldOCmHCDAhVT8UZTO//HqnitUg\r\nBtnqBVwsymlNHQuv7UeQS+4ypACKcUTeJ/FX7KwP9nGPeZ/zNNYDybTb9wTC\r\ne1xeFWfj1GYjHnRsfWBzpvevSh4WeaGv8wqFeFfsoYSn5UdyFhYgKXKxUAlS\r\nfdjUwVqjPvZXi7lXAZo18XlrQ6lfGtNJp2E+JNEQa4mQR2AwAC1fP9WFgYak\r\n5upDMQSIEtxnN5D0gWXvY+03S4FK815HQsTlYEX4VIjigzi6qFCwtZlsGXfl\r\ns+Mg8/UKBK7ZcIaiUYq7JJsSoVze4Ci5HS6V0GEmDqse1aDpczzbkLvS5PYE\r\n7jIHHHzf87SiMe4/5604NUbTp/KLQG9hENk6qjtyjzq8orHskDIEWXnse9X0\r\n308bBZfjF3eAwzKDSQ20Zbq7VT0J5WDJNBNrCrqgRaDQoiMkpgGv/vAkaQmU\r\nKmo06UYBylNp6Jw27VUhRMPL0Sv6yJy6Ui+vqJUICV2n3mMVfbjdVWJT8G0s\r\nveOzVJ+b0QhX3VKA5/Ak716avspa/dIaRN8x5J8FXvkxOcpNM15hJr0eI/Oa\r\nIFDDZBiyVoxzXjZdc8wlOzRZiU+J3gWiGfFe7XPJQpbHnzF2aBBJ9oDS/bgR\r\nPM3ZZaQ/AiduaKBBgLaeYQjw3X9h5ZQHaBc=\r\n=6WsR\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "faith_yk",
+        "email": "faith_yangkui@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "faith_yk",
+            "email": "faith_yangkui@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-webpack-numbers_1.0.0_1669802533126_0.9370995951557803"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,45 @@
+{
+    "name": "0423-lijintao",
+    "version": "1.0.0",
+    "main": "all.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "keywords": [],
+    "description": "",
+    "_id": "0423-lijintao@1.0.0",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-bsb9WJGRo5zklcWHUFbrSmKXKBP/r4l2DqJFADes8Vz4a/JqCg2dQmGWWv19rmApLGS5fEaFH1OczJGQzXRBqw==",
+        "shasum": "01430bb23caf7a856e86e1f9c8379a60cd155cdc",
+        "tarball": "https://registry.npmjs.org/0423-lijintao/-/0423-lijintao-1.0.0.tgz",
+        "fileCount": 11,
+        "unpackedSize": 7577,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIECeUqvEAbv+VSIM8x14ra351qaIArLdBwWbBzi5iABxAiEAjE3TCVXL3T19XPXUCGJNl9JUKvCk4zXr+qIE6dVM8T8="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiZWu9ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmqklg/+JpyIeAgyGnLF7j6Se4gPPw2fphag8qnA9V1EPlpNyehgP2rg\r\nnYGEOH8YtasBWEBl68U4+UQJG7zKJ3wo/kuzJCgH4OHj31EZHB/zLwUdFzMj\r\ns4k5q6PGDkQTk9le71GqvYkb3cWlAXUOSiY2W9VqOBuTgATvtTCdwCEbcV17\r\nO0OPT1EK/MqWKfcPBSzJctwnQKR8JQuQGOD3lMrX2ChEZZpwuyl8Lv0dGA/k\r\nP3Ui4ndLCeR4Jm9Xne1ibqTj19o+rUd1KLDzCbZPlro7Wr4ZrDybaK4kWxpD\r\nn36ABRmt/4U6VOzzujF0Xq9FSDHRSAaf0gNQh5ijPTtJ0SsAA3PYNlQt2xhD\r\ngkmT1+z7FVv8p458GJvP2DF2qPCngiPwJ+cM63R1f8b6QCA03TXw3SfJYKGU\r\nMc6HVfrRN1XjqKKOq2UJuc0j0MOFA52wVQcF5o4NiXJtUJtOigBeKCJKowqZ\r\nzUnaQRiKPIPv8mtIRFW1vM7HrgzaK4wYznSOy3ZDYkDG7zOE0E2tRhj8/TQZ\r\nEb2WLhV98TmKfal1vVSzvCDamvjcnAG6HBy/l0SPNiWLPJY2R9WInHVwhGAI\r\nKlybjMoqwKxJswRfus5E7XNVf9cNC1HL59DaLag1S81lf5/hA0fA2Op+Cmj2\r\nXOM2lVQf3ixcMa952HpQXe+N6WAxUW3ZmpY=\r\n=hDrl\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "li_jintao_1002",
+        "email": "570463531@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "li_jintao_1002",
+            "email": "570463531@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0423-lijintao_1.0.0_1650813885729_0.06128476816462891"
+    },
+    "_hasShrinkwrap": false
+}

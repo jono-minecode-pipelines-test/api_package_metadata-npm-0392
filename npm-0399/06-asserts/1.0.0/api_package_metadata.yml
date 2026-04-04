@@ -1,0 +1,43 @@
+{
+    "name": "06-asserts",
+    "version": "1.0.0",
+    "description": "",
+    "main": "01-assertsdemo.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "jquery": "^3.2.1"
+    },
+    "_id": "06-asserts@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.1",
+    "_npmUser": {
+        "name": "awasekhirni",
+        "email": "awasekhirni@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-WS+w+OYl7+LRTWMa+qpWPh2B7VUwxHhCea6SmOyWceNnOAybTtkQT6xYyvXLg49WBxHkqdWS5abRH0lpb5mJAg==",
+        "shasum": "f97ad253e2a733c7bf70e3df84c2979f97fd9573",
+        "tarball": "https://registry.npmjs.org/06-asserts/-/06-asserts-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICofjouM8tpeExQALfM2ShBSlXBW/8hQsMRSTGZBGmVsAiBWlUmQ4p2WEOFkM4Xg4wtNSz4q/6xNc52H7QnOFyoXMA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "awasekhirni",
+            "email": "awasekhirni@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06-asserts-1.0.0.tgz_1512618785639_0.9776136633008718"
+    }
+}

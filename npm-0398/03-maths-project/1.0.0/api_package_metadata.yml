@@ -1,0 +1,46 @@
+{
+    "name": "03-maths-project",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "gitHead": "36e364108e5ce7e581b06cccec15e2e555e5872b",
+    "_id": "03-maths-project@1.0.0",
+    "_nodeVersion": "14.11.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-CrxX+9fx6LE15opedOruq9RjdoNfVl+SXk/48WilpnWRq4YDjNfW9zHUT/eXYnU/pr2mVrSGjWZ4Jvx4tkpL8Q==",
+        "shasum": "bc57106cc6ab651b2884d34d7199998586c27db8",
+        "tarball": "https://registry.npmjs.org/03-maths-project/-/03-maths-project-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1402,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfqZCZCRA9TVsSAnZWagAAkaIP/2Lc7KH1AQufMPM1CuWW\nLAjcM0ULMpMj7GbdrL9MkaOkUrQlPhiZQmxmtEkj4fzjhJqtXeZSD00ey1Of\nu5Cq93ug24/UVypcHLZF/oOKyYY+KIDPOiDGuoS0dTDCINuszNYOAzhod9Jp\n/ORmupRPM+qtIBazwNi1THduqZy/tLtRmlMvWEafKvBFn+J1Eb/sqF6xDunH\nYjRu4jFUhmRhUnpN6aIKqj2wO09066+MBAN5VVpUV++/2oWACSV/CBLxeb1I\nCbM1OcG7pIvthhE39l8Sqi0+0jH0r09LikerpANXsg9wIXqa/LeZH/FnWwIl\nARtea+mBRJpa15JgNcMe9t7vuApHKdHNkTQAik/OA5ZAyHf04INS+S9cZhNJ\nSu6xL2+4GNUSBduc2EgjL6tu8wG0loghj/uGfGhPPiNKBczjg/MM6jHvMXKY\nNBtFiqaiQJH72IYjUnOXAvhKyERsKEDrdEqSm6brDB7IMi4gOI6kthl8GU6s\nln5kbm86mp3+1Gox93asd02kBMX7ora2dgpFoa8HeMp9JkgKkK+layzz9rI+\nPKR6rfo+6KNnsDXxKNjR9QG3tX3tiAZibvkziGkOdsTe4B/v0WI8BCVtryUs\npQ5PTidn6kspUEFP9yc1tgLTaq645tzpuS4RP2lvF+PrEQ6Tkk5B4Id7HW9e\neoL5\r\n=uVJF\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCeHQLy/FYm4izPcQO/nde//fPqTvEu13TLu/o7NhrMEgIgca0CeDLG0bn8pVMK0GZiH1Q93LS3fKHeBrc6Wic0iYk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "angelcruz",
+        "email": "langelcruzlara@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "angelcruz",
+            "email": "langelcruzlara@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-maths-project_1.0.0_1604948120683_0.9142736355937688"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,52 @@
+{
+    "name": "06_changfu_utils",
+    "version": "1.0.0",
+    "description": "a javascript utils",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "math",
+        "why",
+        "format",
+        "changfu"
+    ],
+    "author": {
+        "name": "changfu"
+    },
+    "license": "MIT",
+    "_id": "06_changfu_utils@1.0.0",
+    "_nodeVersion": "14.18.2",
+    "_npmVersion": "9.1.2",
+    "dist": {
+        "integrity": "sha512-jK8pKVJ6aUI+pBLqbipoGhkQCHrlqZZx0ijtbXQnX/KM2ICOCk2c4+rvGyuLs/7XSvs6ueSYUkmHmvtLk96lUQ==",
+        "shasum": "05c3ca036a2930c6a04e42f4e83461d0bb99e1df",
+        "tarball": "https://registry.npmjs.org/06_changfu_utils/-/06_changfu_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 601,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDA1wZIFp0/L1SxxZ6iIxeNDEh0vAuO/6BiMWSzzeNl1wIgFNY0AukTyHNU9vJsGsNGmHhHvwYhVluG+8uaUNzwkEM="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJje6WYACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqmnQ//SRYU2cSh2Z5aUtR0ztxT3m0lXIZYN/7OkyBOvq4UHDgbIrIQ\r\nGHe0gsdYKkPI09gwxI/U7wrNhsFuJhxQdNxqDnYD/jaSM1HxdaOQJlePDIyY\r\nDxQozjOTAWvMhUbz1TTFytp0b80rDDXRpbX+PXyOsSyStBD9W6zCagJRKtZ/\r\nV/N0TwtdNiE9mMzIjmQiAOEvBp8hkDrhwt4yxXPIrXgcAj0Ki9HOrKf+t+wv\r\nKNVFw/a2mkL57u4AIeZuNYdarPRZoML+SDj5Etbp9J/u+PIaxOzYsFiyrZyQ\r\nLsAMczlfldukNIKP557jdTlDo89JtQK6pvyMzIyZuYfMlg8TWIHkHfG4gxfl\r\nhrExilO5LbroH0eyMQziaO7OutGFUEUoevJxGrTIFerzwHkaQW26drI/l1gH\r\nFDqgpamQt9GTFsYzppzeaXhNNi6ihUVPw5bQz+WpdhbtFBjOJYzUpwsRssMH\r\nRq0s8h7wlNcqpDtuYgPcC0jC3J2Z8h/sQ1m4kMTzt1Qzu7GrdScrvj8uicyc\r\nfrKgvMZdS+srHWSd8I9NtPvq4hyBl4SvXzsnjmjIoDuH58it/u2XdrMEzUOf\r\nl3EBPInVQQRlbS0taAwBs2MQ9TY+gN0KIXRJd5G6pfuyOGDDNQqUN4oHbcQW\r\nSKKtxAXLyqBndZ5kzSRdK+S2TmuKNVc2Vks=\r\n=ZkE5\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "changfuchen",
+        "email": "changfuchen@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "changfuchen",
+            "email": "changfuchen@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06_changfu_utils_1.0.0_1669047704762_0.35409461527271113"
+    },
+    "_hasShrinkwrap": false
+}

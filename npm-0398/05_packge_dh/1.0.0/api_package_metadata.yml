@@ -1,0 +1,46 @@
+{
+    "name": "05_packge_dh",
+    "author": {
+        "name": "ddhh"
+    },
+    "version": "1.0.0",
+    "description": "test npm commit",
+    "main": "index.js",
+    "keywords": [
+        "dateFormat , escape"
+    ],
+    "license": "ISC",
+    "_id": "05_packge_dh@1.0.0",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.14.0",
+    "dist": {
+        "integrity": "sha512-oyrIyjp9itufeftd6tMVjfwvYU6RZbHDWccESudAlkdD6CK0Djq7/b4BOBRvW3umcS9tg6mmonF0fC6+mc/fqg==",
+        "shasum": "8f15b0e4a3b0a16c60f4de1ab979864997ca01c4",
+        "tarball": "https://registry.npmjs.org/05_packge_dh/-/05_packge_dh-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 2807,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHYI6GpvWnd7zj913cXrVvMc0cdFHWVOimNZV2toC2X+AiEAxdMG5FUUDBjlYKBUH0h4Kx7DeXfAsTUpOycik8LNlpI="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjcKWVACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmosyw/6AvZODDZyiboVoWydDooOY8dFNbzCgSunaqIZ0bwFQGrHUMuP\r\nzETaIifGupHcIYMRTofdWt/HuS3HISrFcs856VpgN5iBbYqicsFZwGS1Bin5\r\n2IUDCgRFQoO/Imzp1ZpvTcgiA1nDLxguad4kQYQ7dQLGmwFyhGxCNoLOHeii\r\nq9ucNiWCujwiCmsmfXIYSuagVnUyuSSNiuuflonlHlcGo4Qj/FvlUdAIR7Jo\r\nko3AyEviEz/YjPyArK/2bsm4OvcGGMNS6QNMnDLmiwjc+Xy5wWcPLt/u7nUF\r\ntad2nSxkMB8m8tGS/r1iUDIs9NJ+oAGI7U7da0FwAebUNv27tbmtP+HOZmN+\r\n3nkrW29ztupRlWR8crVH2OVue7oBDu7zUtftEDtE+o2b5jGpPK3AmTQE0W/y\r\nePjcZ4AAeDXej0+ygzKvRPa25PfhsK6kf2387L/1FRJgYV5PUl6Eo9HUeirI\r\nmFa3zOk6I/Had6mgECKTPMMMLAt1JafCjjdAgbVfXtrADjEyzSDJKyqL0tUg\r\njn8q6MO59GqR7lm7Q1L12EjQlF8Qb9QFCZLn2OujTc+JjaxAslquHBHBliC/\r\nKzy01h/NYZ1v5Jo5kLC22ra4Xwx7gpZd1hbLAy0M1XqlNlmtjtCRJblYfGx+\r\nPfhBRvRo/aWivWarh6u75WUCd44rhwKBS6o=\r\n=rV71\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "ddhh",
+        "email": "2583448925@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ddhh",
+            "email": "2583448925@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_packge_dh_1.0.0_1668326805634_0.4196043622259682"
+    },
+    "_hasShrinkwrap": false
+}

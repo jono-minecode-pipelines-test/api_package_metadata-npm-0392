@@ -1,0 +1,61 @@
+{
+    "name": "07_adventure_game",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "adventure_game": "lib/index.js"
+    },
+    "scripts": {
+        "start": "tsc && node components/index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Aqeel Shahzad"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.2.0",
+        "chalk-animation": "^2.0.3",
+        "inquirer": "^9.1.4"
+    },
+    "devDependencies": {
+        "@types/chalk": "^2.2.0",
+        "@types/chalk-animation": "^1.6.1",
+        "@types/inquirer": "^9.0.3"
+    },
+    "_id": "07_adventure_game@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "9.2.0",
+    "dist": {
+        "integrity": "sha512-RIbsVPh6iDuEXI9iu7K7BqTZXPVASk1m8sUerVa9IEtzZlopqmPo3MfaW6tY/xeWA+Quiit6GXeHAF7s2LzPYQ==",
+        "shasum": "271111901afe0cee213babacfca5b3820174cfb4",
+        "tarball": "https://registry.npmjs.org/07_adventure_game/-/07_adventure_game-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 11104,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIB+A0KaIGZPE0XNr9kkH8W6uY6E3qQDC2KBot+MIWsymAiEAuQY+9VLiTsaDrSjLB5yQ7VbvKqpszLr9N/8Kyx06+ZM="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjvmCnACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmos5g//dAVimdKbE2IKW6zndRIattRb0VwE3vFGaa8ha3JfblahUDxM\r\n7kh8/HDQEEWEcFS9qAG7vKcfE06lmDJF6PQ+u7uLZFJ8u7SI+vdefVLwNedO\r\nrQOjxRKF3pqarLr/GzteDRcb+t0y7nPXB9QZZ2OJQDaGs1URaQHtLmDmaKpp\r\n3gZmvA4NnRgHl6zS+YyLqfj5JfQRGhlF5hC6vPrtCuyQBwkuQqs8XkWOpBz5\r\nHJYfwGoKDKMssmUVwiNBKiynymvhPItpE/OU6iusF2NruESXQlcmO81qfDyh\r\nGq1gHFmDZC272GJ8EBZZhHP48UHjIs3VxzXfGTHWBkQiFYvKUa8OmZfRH1+c\r\nJGLJAe5cQZbwsPd/Z+tvAulsb00YiIP5SPehn9FtsU86Rn4JHithjegrp4Ph\r\nAUl4UXyYIMdRttzXTFS8Ak04L3dpDdng6aN3UMJ1tByBV6B+xmCiysBP4qxr\r\n1nyEudeh71z6B5a6Z76MCME6ZDUbiZqfRrae2wPRmJDFEq++4dB+Fm8Bdm7C\r\nC64MEUazc5a73usiNnTOb7Ta3Twr2vNbjuJQVFMUZe+iWP/SlxtHqgLS3Mi1\r\nqjiY7ri7L0R4gHvnjMtIAJVELJp/NtiCrHdcpzT++bZ6JxuBcz7SSjOyEzrH\r\nubYRVliaQONA+L7MIS4XslthGLYg7bKcbbo=\r\n=2AVH\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "shahbazali194",
+        "email": "shahbazmrasi788@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shahbazali194",
+            "email": "shahbazmrasi788@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07_adventure_game_1.0.0_1673420967094_0.049800955896878385"
+    },
+    "_hasShrinkwrap": false
+}
