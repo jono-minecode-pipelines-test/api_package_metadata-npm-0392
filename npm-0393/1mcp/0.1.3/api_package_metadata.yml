@@ -1,0 +1,98 @@
+{
+    "name": "1mcp",
+    "version": "0.1.3",
+    "description": "MCP server aggregator with sandboxed JavaScript execution using WASM & QuickJS",
+    "type": "module",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "bin": {
+        "1mcp": "dist/cli/index.js"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "javascript",
+        "quickjs",
+        "v8-isolates",
+        "sandbox",
+        "code-execution"
+    ],
+    "author": "",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/buremba/1mcp.git"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsx watch src/index.ts",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@onemcp/ai-sdk": "^0.1.1",
+        "@onemcp/shared": "^0.1.1",
+        "@hono/node-server": "^1.13.0",
+        "archiver": "^7.0.1",
+        "commander": "^12.0.0",
+        "esbuild": "^0.24.0",
+        "fflate": "^0.8.2",
+        "hono": "^4.0.0",
+        "ipaddr.js": "^2.2.0",
+        "jose": "^5.2.0",
+        "json-schema-to-typescript": "15.0.4",
+        "kleur": "^4.1.5",
+        "nanoid": "^5.0.0",
+        "open": "^10.0.0",
+        "pino": "^9.0.0",
+        "pino-pretty": "^11.0.0",
+        "quickjs-emscripten": "^0.30.0",
+        "tldts": "^6.1.0",
+        "undici": "^7.0.0"
+    },
+    "devDependencies": {
+        "@types/archiver": "^6.0.2",
+        "@types/node": "^22.0.0",
+        "tsx": "^4.19.0",
+        "typescript": "^5.8.3"
+    },
+    "gitHead": "cf28e4802ee791ec0e87fb318a0a17f3cb654060",
+    "_id": "1mcp@0.1.3",
+    "bugs": {
+        "url": "https://github.com/buremba/1mcp/issues"
+    },
+    "homepage": "https://github.com/buremba/1mcp#readme",
+    "_nodeVersion": "25.2.1",
+    "_npmVersion": "11.6.2",
+    "dist": {
+        "integrity": "sha512-3/qSQoukaPbt+/i5JJ5PwzxfSNvnYE6hnUqBzaj02CP+raJ/avM4IZDhvJyp6cqRe/FaAhLpxRhhLLQFnObaZg==",
+        "shasum": "0385bfba0ebe45476469c27f56cb2ccd59df1a11",
+        "tarball": "https://registry.npmjs.org/1mcp/-/1mcp-0.1.3.tgz",
+        "fileCount": 70,
+        "unpackedSize": 151979,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQD5Q+gfyhyoHmhwjHUD/RPD1ROvz5oqXPcTWFtIpmiZtwIgO71pUUyFmxMAeDSQ6eQJAlyp+W03JChf56ONB1P10NU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "buremba",
+        "email": "emrekabakci@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "buremba",
+            "email": "emrekabakci@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1mcp_0.1.3_1763850885979_0.5492661054241348"
+    },
+    "_hasShrinkwrap": false
+}

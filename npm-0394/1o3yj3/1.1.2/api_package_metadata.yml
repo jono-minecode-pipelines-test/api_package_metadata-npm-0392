@@ -1,0 +1,45 @@
+{
+    "name": "1o3yj3",
+    "version": "1.1.2",
+    "description": "1o3yj3",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kennethlee81zp"
+    },
+    "license": "ISC",
+    "_id": "1o3yj3@1.1.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-gWrKMQtfvwJOqWs+XxPQW3le58+A3fwYW5mfPNfH1JvD0TJ0Lqni1O4aDr4Ciyr7zIBnNO6pzR0N/agz/ibAxA==",
+        "shasum": "32fee92d46e81200f9168b3394fe2db16c245cc0",
+        "tarball": "https://registry.npmjs.org/1o3yj3/-/1o3yj3-1.1.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 850,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEZZEQgQUZHDobgMhu4zbuu9gZTH/uUiS2mNQ+sim6fzAiEA4zjZKpQ4sXr0whDSTjcneVdFxvyQDFfCWeGZ+zFfwG0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kennethlee81zp",
+        "email": "kennethlee81zp@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kennethlee81zp",
+            "email": "kennethlee81zp@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1o3yj3_1.1.2_1683368751667_0.8732135562608367"
+    },
+    "_hasShrinkwrap": false
+}

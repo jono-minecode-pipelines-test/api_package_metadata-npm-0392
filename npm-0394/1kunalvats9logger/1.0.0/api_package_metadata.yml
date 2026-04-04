@@ -1,0 +1,49 @@
+{
+    "name": "1kunalvats9logger",
+    "version": "1.0.0",
+    "description": "",
+    "main": "logger.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "dev": "nodemon src/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "nodemon": "^3.1.10"
+    },
+    "_id": "1kunalvats9logger@1.0.0",
+    "_nodeVersion": "24.2.0",
+    "_npmVersion": "11.3.0",
+    "dist": {
+        "integrity": "sha512-7GWJnCg+uFwTsM3KGyItzd8JwB6b2ljsg2+s4B7GjYgsjl0ohQJC6Dl+XP9IlEFcAS+ew17StubaUffm8BWUoQ==",
+        "shasum": "2192b80b3bff783895e5bc1f4445d5c9858edb89",
+        "tarball": "https://registry.npmjs.org/1kunalvats9logger/-/1kunalvats9logger-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 743,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIGDinL0WkGFaYBinDlPDdGigKskKRAhFmRUjDBx6phBUAiAE4xvUnQOyTOTN4ibApQd0hRW3ZzNtayZn9SyFkT5NVg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "1kunalvats9",
+        "email": "1kunalvats9@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "1kunalvats9",
+            "email": "1kunalvats9@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/1kunalvats9logger_1.0.0_1755496429236_0.8865665221026182"
+    },
+    "_hasShrinkwrap": false
+}

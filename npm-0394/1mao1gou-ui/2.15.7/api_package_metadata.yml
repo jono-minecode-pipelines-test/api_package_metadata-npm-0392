@@ -1,0 +1,181 @@
+{
+    "name": "1mao1gou-ui",
+    "version": "2.15.7",
+    "description": "A Component Library for Vue.js.",
+    "main": "lib/1mao1gou-ui.common.js",
+    "typings": "types/index.d.ts",
+    "scripts": {
+        "bootstrap": "yarn || npm i",
+        "build:file": "node build/bin/iconInit.js & node build/bin/build-entry.js & node build/bin/i18n.js & node build/bin/version.js",
+        "build:theme": "node build/bin/gen-cssfile && gulp build --gulpfile packages/theme-chalk/gulpfile.js && cp-cli packages/theme-chalk/lib lib/theme-chalk",
+        "build:utils": "cross-env BABEL_ENV=utils babel src --out-dir lib --ignore src/index.js",
+        "build:umd": "node build/bin/build-locale.js",
+        "clean": "rimraf lib && rimraf packages/*/lib && rimraf test/**/coverage",
+        "deploy:build": "npm run build:file && cross-env NODE_ENV=production webpack --config build/webpack.demo.js && echo element.eleme.io>>examples/1mao1gou-ui/CNAME",
+        "deploy:extension": "cross-env NODE_ENV=production webpack --config build/webpack.extension.js",
+        "dev:extension": "rimraf examples/extension/dist && cross-env NODE_ENV=development webpack --watch --config build/webpack.extension.js",
+        "dev": "npm run bootstrap && npm run build:file && cross-env NODE_ENV=development webpack-dev-server --config build/webpack.demo.js & node build/bin/template.js",
+        "dev:play": "npm run build:file && cross-env NODE_ENV=development PLAY_ENV=true webpack-dev-server --config build/webpack.demo.js",
+        "dist": "npm run clean && npm run build:file && npm run lint && webpack --config build/webpack.conf.js && webpack --config build/webpack.common.js && webpack --config build/webpack.component.js && npm run build:utils && npm run build:umd && npm run build:theme",
+        "i18n": "node build/bin/i18n.js",
+        "lint": "eslint src/**/* test/**/* packages/**/* build/**/* --quiet",
+        "pub": "npm run bootstrap && sh build/git-release.sh && sh build/release.sh && node build/bin/gen-indices.js",
+        "test": "npm run lint && npm run build:theme && cross-env CI_ENV=/dev/ BABEL_ENV=test karma start test/unit/karma.conf.js --single-run",
+        "test:watch": "npm run build:theme && cross-env BABEL_ENV=test karma start test/unit/karma.conf.js"
+    },
+    "faas": [
+        {
+            "domain": "element",
+            "public": "temp_web/element"
+        },
+        {
+            "domain": "element-theme",
+            "public": "examples/1mao1gou-ui",
+            "build": [
+                "yarn",
+                "npm run deploy:build"
+            ]
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/ElemeFE/element.git"
+    },
+    "homepage": "http://element.eleme.io",
+    "keywords": [
+        "eleme",
+        "vue",
+        "components"
+    ],
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/ElemeFE/element/issues"
+    },
+    "unpkg": "lib/index.js",
+    "style": "lib/theme-chalk/index.css",
+    "dependencies": {
+        "async-validator": "~1.8.1",
+        "babel-helper-vue-jsx-merge-props": "^2.0.0",
+        "deepmerge": "^1.2.0",
+        "normalize-wheel": "^1.0.1",
+        "resize-observer-polyfill": "^1.5.0",
+        "throttle-debounce": "^1.0.1"
+    },
+    "peerDependencies": {
+        "vue": "^2.5.17"
+    },
+    "devDependencies": {
+        "@vue/component-compiler-utils": "^2.6.0",
+        "algoliasearch": "^3.24.5",
+        "babel-cli": "^6.26.0",
+        "babel-core": "^6.26.3",
+        "babel-loader": "^7.1.5",
+        "babel-plugin-add-module-exports": "^0.2.1",
+        "babel-plugin-istanbul": "^4.1.1",
+        "babel-plugin-module-resolver": "^2.2.0",
+        "babel-plugin-syntax-jsx": "^6.18.0",
+        "babel-plugin-transform-vue-jsx": "^3.7.0",
+        "babel-preset-env": "^1.7.0",
+        "babel-preset-stage-2": "^6.24.1",
+        "babel-regenerator-runtime": "^6.5.0",
+        "chai": "^4.2.0",
+        "chokidar": "^1.7.0",
+        "copy-webpack-plugin": "^5.0.0",
+        "coveralls": "^3.0.3",
+        "cp-cli": "^1.0.2",
+        "cross-env": "^3.1.3",
+        "css-loader": "^2.1.0",
+        "es6-promise": "^4.0.5",
+        "eslint": "4.18.2",
+        "eslint-config-elemefe": "0.1.1",
+        "eslint-loader": "^2.0.0",
+        "eslint-plugin-html": "^4.0.1",
+        "eslint-plugin-json": "^1.2.0",
+        "file-loader": "^1.1.11",
+        "file-save": "^0.2.0",
+        "gulp": "^4.0.0",
+        "gulp-autoprefixer": "^6.0.0",
+        "gulp-cssmin": "^0.2.0",
+        "gulp-sass": "^4.0.2",
+        "highlight.js": "^9.3.0",
+        "html-webpack-plugin": "^3.2.0",
+        "json-loader": "^0.5.7",
+        "json-templater": "^1.0.4",
+        "karma": "^4.0.1",
+        "karma-chrome-launcher": "^2.2.0",
+        "karma-coverage": "^1.1.2",
+        "karma-mocha": "^1.3.0",
+        "karma-sinon-chai": "^2.0.2",
+        "karma-sourcemap-loader": "^0.3.7",
+        "karma-spec-reporter": "^0.0.32",
+        "karma-webpack": "^3.0.5",
+        "markdown-it": "^8.4.1",
+        "markdown-it-anchor": "^5.0.2",
+        "markdown-it-chain": "^1.3.0",
+        "markdown-it-container": "^2.0.0",
+        "mini-css-extract-plugin": "^0.4.1",
+        "mocha": "^6.0.2",
+        "node-sass": "^4.11.0",
+        "optimize-css-assets-webpack-plugin": "^5.0.1",
+        "postcss": "^7.0.14",
+        "progress-bar-webpack-plugin": "^1.11.0",
+        "rimraf": "^2.5.4",
+        "sass-loader": "^7.1.0",
+        "select-version-cli": "^0.0.2",
+        "sinon": "^7.2.7",
+        "sinon-chai": "^3.3.0",
+        "style-loader": "^0.23.1",
+        "transliteration": "^1.1.11",
+        "uglifyjs-webpack-plugin": "^2.1.1",
+        "uppercamelcase": "^1.1.0",
+        "url-loader": "^1.0.1",
+        "vue": "2.5.21",
+        "vue-loader": "^15.7.0",
+        "vue-router": "^3.0.1",
+        "vue-template-compiler": "2.5.21",
+        "vue-template-es2015-compiler": "^1.6.0",
+        "webpack": "^4.14.0",
+        "webpack-cli": "^3.0.8",
+        "webpack-dev-server": "^3.1.11",
+        "webpack-node-externals": "^1.7.2"
+    },
+    "directories": {
+        "example": "examples",
+        "lib": "lib",
+        "test": "test"
+    },
+    "author": "",
+    "gitHead": "50a464ea555c0711d1c47efa31c3cff742ededf1",
+    "_id": "1mao1gou-ui@2.15.7",
+    "_nodeVersion": "10.18.0",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-E3h3f9IAWnEYdi3E2CN/eLg8ma9aY6LqwgnTKRGBw4MJJo5pvR0oBs1lvWnZz/t7N5PdXlDeppupezTJ3a86tw==",
+        "shasum": "3e853ec5de5c725dabcf3e8719b1a57f4c1e07bc",
+        "tarball": "https://registry.npmjs.org/1mao1gou-ui/-/1mao1gou-ui-2.15.7.tgz",
+        "fileCount": 968,
+        "unpackedSize": 7848489,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhlOabCRA9TVsSAnZWagAAXTkP/RcKxPbvU0rp5Kw7M5O0\nF3lGA8TVnXiA5lnyu+esbfKxijpRSeMP1+r0J4AmDYrZg09aj4/bS4fhffke\n4dYBqVYaZVDDWpgygvV/WMPlZUA/bEgJNstkMIvnsOUdLmJNOrgYyzhCzhQz\n8lV2iRJs1nB7+lCgLf/Eik9neNzIYJuZlvJpYlmPOR5YkvPWY4+/oxsCJKkl\naQ0OwRWDoOWr7rcm2agDe9LTPUfRSisZ51S0G0J/df5H5aoRL93OrG0w5vs3\nms8gCxS0lyO7NmLh7CBCtc/ICd6LBWTeXGwal8yTEW5PJikU6pT9mHNcs6Ih\nywWViwieFOe93lJILt1oUaSKdsaaFvPIiWcRzBZ7bQ6TD/yuLfaYwoi+yORB\nQMy7+2Y/l+AluYgxYcr/RiIPbMFu1n7hMArL99QznpjWm3OofcEong1sCpwt\nDCOu/XtGPSVbxc5/ziPzAlYdvYQGCCcjU8RkvI/xHCGvzTuADbYUDgmBS3hn\n9moGLRBs34E6ZzWjnDXnywyCaYV4Wtm9eS4GCQnr+KeRba4I1LszcPBM4iEW\nBaLPBPI4NYYNbekXwK1yQ9FfBqnkBENdmNw/hK1jl9f56ppO+lMoY0BpZge6\npmsp6PZNeWqChptknkAloVoBaBiMNJTeR74LmVOBPiSzAeHUEWq/TLJrYYuk\nC7jV\r\n=zm1d\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCeQb8tXEYrBznjIA8Nn2JeTXOdFqX0MsgIybHa0+ni5AIgBXirQiz9zP2hmU2depn0dKg29e8av8jkOfRTK5eYHEk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mh63",
+        "email": "xlsq8712911663@qq.com"
+    },
+    "maintainers": [
+        {
+            "name": "mh63",
+            "email": "xlsq8712911663@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1mao1gou-ui_2.15.7_1637148314874_0.7153748198840952"
+    },
+    "_hasShrinkwrap": false
+}

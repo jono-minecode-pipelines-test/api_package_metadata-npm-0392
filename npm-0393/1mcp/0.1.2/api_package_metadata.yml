@@ -1,0 +1,98 @@
+{
+    "name": "1mcp",
+    "version": "0.1.2",
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "javascript",
+        "quickjs",
+        "v8-isolates",
+        "sandbox",
+        "code-execution"
+    ],
+    "author": "",
+    "license": "MIT",
+    "_id": "1mcp@0.1.2",
+    "maintainers": [
+        {
+            "name": "buremba",
+            "email": "emrekabakci@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/buremba/1mcp#readme",
+    "bugs": {
+        "url": "https://github.com/buremba/1mcp/issues"
+    },
+    "bin": {
+        "1mcp": "dist/cli/index.js"
+    },
+    "dist": {
+        "shasum": "6e21f1ccb81c7240abe95b0e566eca51c8a30771",
+        "tarball": "https://registry.npmjs.org/1mcp/-/1mcp-0.1.2.tgz",
+        "fileCount": 70,
+        "integrity": "sha512-huCSh4tR2bmrsb8q7ZzDQH2VayIfy+QcG7cV1WcO7BHGmIZbAufKFtZnAcYvnMOlAP0su8HGjFU8EqRDdh9KyQ==",
+        "signatures": [
+            {
+                "sig": "MEQCIEvd3m5gytn+vs1pVjnCTeq+0OtvmxxlnbhLDUTTOm30AiAFSfoH85bGohHNzyd4ELw+6nQJgpb5wcw/ve0UEgjPPg==",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 151979
+    },
+    "main": "dist/index.js",
+    "type": "module",
+    "types": "dist/index.d.ts",
+    "gitHead": "cf28e4802ee791ec0e87fb318a0a17f3cb654060",
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc",
+        "typecheck": "tsc --noEmit"
+    },
+    "_npmUser": {
+        "name": "buremba",
+        "email": "emrekabakci@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/buremba/1mcp.git",
+        "type": "git"
+    },
+    "_npmVersion": "11.6.2",
+    "description": "MCP server aggregator with sandboxed JavaScript execution using WASM & QuickJS",
+    "directories": {},
+    "_nodeVersion": "25.2.1",
+    "dependencies": {
+        "hono": "^4.0.0",
+        "jose": "^5.2.0",
+        "open": "^10.0.0",
+        "pino": "^9.0.0",
+        "kleur": "^4.1.5",
+        "tldts": "^6.1.0",
+        "fflate": "^0.8.2",
+        "nanoid": "^5.0.0",
+        "undici": "^7.0.0",
+        "esbuild": "^0.24.0",
+        "archiver": "^7.0.1",
+        "commander": "^12.0.0",
+        "ipaddr.js": "^2.2.0",
+        "pino-pretty": "^11.0.0",
+        "@onemcp/ai-sdk": "^0.1.0",
+        "@onemcp/shared": "^0.1.0",
+        "@hono/node-server": "^1.13.0",
+        "quickjs-emscripten": "^0.30.0",
+        "json-schema-to-typescript": "15.0.4"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "tsx": "^4.19.0",
+        "typescript": "^5.8.3",
+        "@types/node": "^22.0.0",
+        "@types/archiver": "^6.0.2"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1mcp_0.1.2_1763850505049_0.5443217542321019",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}
