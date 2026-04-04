@@ -1,0 +1,48 @@
+{
+    "name": "03-custom-wyt",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom-wyt@1.0.0",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "7.15.0",
+    "dist": {
+        "integrity": "sha512-YEPfGdIf/XHDM34INoBBZz2I3JIDfhHU4Q3ipWQ0w//B+cxe/z5g+Zu7W/USGBWFrV4GH+y3mrikvPlE2/XCig==",
+        "shasum": "04d970fd2c6ee3f5ecf35ec34684daa92a5d49bb",
+        "tarball": "https://registry.npmjs.org/03-custom-wyt/-/03-custom-wyt-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 494,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgsFf3CRA9TVsSAnZWagAAt3MQAIFVQeWHusrzkxuJ4t/t\nDwWNnzgxCUF46UMeCqSnk2ToGnRVS23HVnIpkSgLAuKPL3SfTx01+bOMxf9V\n4nLeFmZKfNSC/M1I1qlONZAaSRByNWQIyIDQgw+MMa8NtolXzehR8s+13V63\ntnMUsPjQwhZiztI0uvzUK9Dm3T60bPx6TDOWXLzSdqEJwEDlGkEi+rd204xF\nrTHHkHb6UYnevzdusbLCUpdRUvp2GG2v9ouKMIq1M+9rbWLIZ8hR/XCqRTys\n70YqnqfQc+Uotfd1H41eFCMl4k61nTXx1m80sOMU+oAC61KVdHQFQ5yRMXUo\nCxO+N6Nndap7uM7CSHhHVQ9X4WublpnGQKdyaeLHaIF3gmjYWrymuQf2T1l2\n8fgwTLvZOMFKGcvDHnSCf1uP3jZn3h7NsuJcjrVhSOCU7dqpVG3vOZ+faeYX\nEGHIuvCmHhSky8H8j2eyklGfccFXHkeacQXAS1eq+jpI7z20M9Mypr1ZND+k\nRfQZNwDvEIRBNziD4vEhTwrsO+S7NMYMhiRenU8FqikejVCiZSXnj5lTLalF\nnwsfWbUx3hx0OsFC3BZKgtWtrMtUUn+9XNsmmKdKvHvBXKNX08SjOJJUHosA\nCPJidJqJSKH8+1LvH3yAg5IIjPq4RpSqfzYkS7RnQKaXhtKkDzd0H148eeSe\nnaqX\r\n=0Ek2\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCibVv8Eke7UV1EIvhs0k2mBmcV7ak7E0zfsYLumO26QQIhANfUSd1BlEaWxFHCnFUsEX9n0tqG0D/YpxATQsyJrfAL"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wuyuetian",
+        "email": "1511823609@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wuyuetian",
+            "email": "1511823609@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom-wyt_1.0.0_1622169590315_0.5934563834118485"
+    },
+    "_hasShrinkwrap": false
+}

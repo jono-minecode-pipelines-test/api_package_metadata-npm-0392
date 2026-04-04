@@ -1,0 +1,45 @@
+{
+    "name": "024d6q",
+    "version": "1.1.4",
+    "description": "024d6q",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kennethphillips56n5"
+    },
+    "license": "ISC",
+    "_id": "024d6q@1.1.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-LVeCpui3RoMbsebmdb3R4Vg2H7A5favgLQHEov78jVdgeikSyMee89KYg5SM/J4olhE4xTm/cUWEU4wqA/mkPQ==",
+        "shasum": "412495f6a4ea8cb1ca006863b7c138aa04d00914",
+        "tarball": "https://registry.npmjs.org/024d6q/-/024d6q-1.1.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 949,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQChHk8ZxsR6ctJk8a0B++gQJhg/C3ZwwFQ4XFWM67akTQIhAJ5AiBNo0i5VkzQ2EDKapJK8wS+Q9w5pxksj+DJzjeKP"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kennethphillips56n5",
+        "email": "kennethphillips56n5@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kennethphillips56n5",
+            "email": "kennethphillips56n5@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/024d6q_1.1.4_1683378476099_0.7613960170959386"
+    },
+    "_hasShrinkwrap": false
+}

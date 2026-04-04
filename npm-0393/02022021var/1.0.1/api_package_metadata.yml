@@ -1,0 +1,44 @@
+{
+    "name": "02022021var",
+    "version": "1.0.1",
+    "description": "",
+    "main": "gl.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "02022021var@1.0.1",
+    "_nodeVersion": "12.18.3",
+    "_npmVersion": "6.14.11",
+    "dist": {
+        "integrity": "sha512-bFImAe8fLeFyQK3CmOaElvStWKP7nwS1JDuZa0UXHwNYLRsigWwkBi3YND2wbCRKG113p8z60sj3y6PyrMFvGQ==",
+        "shasum": "579afe908c9af8219375c11ce9dc87981d440045",
+        "tarball": "https://registry.npmjs.org/02022021var/-/02022021var-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 270,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgGa6FCRA9TVsSAnZWagAAKHwP+wUOzv6o2i4BDQ38HIC/\nHbLq/LL0n9SRt5oApLeyf2+UHF48SK+JImFHKjXvFBqgN1asRgEwhEVAedc3\nEOO3Fur9Xex7Gsqp9+scGOfG99GemtBCCAUxpCNfURuNVkPmsIUcEx5FBVHg\nXKXdQoOMmAWK8TX7rhhudQL4fBCJxdS9pYhvSm1RtxELZi/ER2sguIV/JmMJ\nRjJVSnxhosqbFqhkSmW/2+ibthnA54m7jM3aKWf0fy1enRNao7r2/2WVrZBt\ndCQ4P//lwrBM/akltizLItGVE3dXYyWe2lBC1xQrglz5kGKQ3xSZeNVpj04/\nIs3QX5zwAN2HGkWYsGuQ0fqA+W4fj/TSXoYuJ/B5fr2B8vI8kej8fC9QFBs2\nVNOSOZ3nzh383MYQtp/DJlFjrX6iNrXj+n+s0Q3rcZebxhvG9YFG4Fg8dsyx\nob6kzqpuRh7wucUDsDQbQO6+ynOg6Axqh+UBgI/5gEFespuMNgRa/kjbqTaj\njytCVJ4FNiaPyTuRGLgLO0/99ZDhxaqXgpaCujKIXkQiv2myzaRalrJPjoDx\n44Ve0hBanS62Mb8UNC1UypzUG5anaTM6T//nEF3YVFdlg95AWOHRJYl3sb86\n0Kq8UAbDA/wPSrcYznG9PHBHkKLpkM2yzvybVoM8kHXlTvmE1eud+MbQnrZv\nnumN\r\n=rEt5\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFM0IkmxkIWk3qVFE2Xzp4MDwXamzqGK3umNGlfUuP3NAiEAhcrmqEcabXU93PY3qM3j02ho3mRAs7QdvPuEgEaL7X4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fpfpfppfp",
+        "email": "rafaellodonet-cm@mail.ru"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fpfpfppfp",
+            "email": "rafaellodonet-cm@mail.ru"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02022021var_1.0.1_1612295813385_0.6946057102112546"
+    },
+    "_hasShrinkwrap": false
+}
